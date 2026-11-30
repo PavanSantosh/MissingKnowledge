@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="తెలుగు వికీపీడియాలో లేని అంశాలపై తెలుగు మూలాలతో రాసిన ముసాయిదా వ్యాసాలు (OKI, IIIT హైదరాబాద్).">
+<title>తెలుగు ముసాయిదా వికీ · Missing Knowledge Library</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@400;600&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box} body{margin:0} img{max-width:100%} [hidden]{display:none!important}
+/* MediaWiki-style reading layout (Vector-like): header bar, left contents rail, article with tabs, floated infobox, catlinks, footer. Own name and wordmark; no Wikipedia branding. */
+:root{
+  --bg:#ffffff; --fg:#202122; --muted:#54595d; --line:#a2a9b1; --line-soft:#c8ccd1;
+  --box:#f8f9fa; --link:#3366cc; --tab-active:#202122; --amb-border:#36c; --hi:#eaf3ff;
+  --f-head:"Noto Serif Telugu", "Linux Libertine", Georgia, "Times New Roman", serif;
+  --f-body:"Noto Sans Telugu", "Nirmala UI", Gautami, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#101418; --fg:#eaecf0; --muted:#a2a9b1; --line:#54595d; --line-soft:#3a3f44;
+  --box:#1b1f23; --link:#88a3e8; --tab-active:#eaecf0; --amb-border:#6d8af0; --hi:#1c2a44; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101418; --fg:#eaecf0; --muted:#a2a9b1; --line:#54595d; --line-soft:#3a3f44;
+  --box:#1b1f23; --link:#88a3e8; --tab-active:#eaecf0; --amb-border:#6d8af0; --hi:#1c2a44; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.65}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--link);outline-offset:1px}
+.page{max-width:1440px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+
+.hdr{display:flex;align-items:center;gap:16px;padding-block:10px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;color:var(--fg)} .logo:hover{text-decoration:none}
+.logo .mark{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-family:var(--f-head);font-size:1.1rem;background:var(--box)}
+.logo .wm{font-family:var(--f-head);font-size:1.2rem;line-height:1.2}
+.logo .wm small{display:block;font-family:var(--f-body);font-size:.7rem;color:var(--muted);letter-spacing:.02em}
+.search{flex:1 1 260px;max-width:480px;display:flex}
+.search input{flex:1;min-width:0;font:inherit;font-size:.9rem;padding:6px 10px;border:1px solid var(--line);border-right:0;border-radius:2px 0 0 2px;background:var(--bg);color:var(--fg)}
+.search button{font:inherit;font-size:.85rem;font-weight:600;padding:6px 12px;border:1px solid var(--line);border-radius:0 2px 2px 0;background:var(--box);color:var(--fg);cursor:pointer}
+.draft{margin-left:auto;font-size:.78rem;color:var(--muted);border:1px solid var(--line-soft);padding:2px 8px;border-radius:2px}
+
+.cols{display:grid;grid-template-columns:210px minmax(0,1fr);gap:28px;border-top:1px solid var(--line-soft);padding-top:16px}
+.rail{position:sticky;top:calc(env(safe-area-inset-top, 0px) + 12px);align-self:start;font-size:.85rem;max-height:calc(100vh - 24px);overflow:auto}
+.rail h4{margin:0 0 6px;font-size:.85rem;font-weight:700;padding-bottom:4px;border-bottom:1px solid var(--line-soft)}
+.rail ul{list-style:none;margin:0 0 18px;padding:0}
+.rail li{margin:6px 0;line-height:1.35} .rail li.sub{padding-left:12px}
+.content{min-width:0;padding-bottom:40px}
+
+h1.fh{font-family:var(--f-head);font-weight:400;font-size:1.85rem;line-height:1.4;margin:0;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;font-size:.85rem;border-bottom:1px solid var(--line-soft);margin-bottom:10px}
+.tabs div{display:flex;gap:16px}
+.tabs a{padding:8px 0 6px;border-bottom:2px solid transparent}
+.tabs a.on{color:var(--tab-active);border-bottom-color:var(--tab-active)} .tabs a:hover{text-decoration:none}
+.tagline{font-size:.8rem;color:var(--muted);margin:0 0 12px}
+
+.prose h2{font-family:var(--f-head);font-weight:400;font-size:1.5rem;line-height:1.4;margin:1.2em 0 .4em;padding-bottom:2px;border-bottom:1px solid var(--line)}
+.prose h3{font-size:1.05rem;font-weight:700;margin:1.1em 0 .3em}
+.prose p{margin:.4em 0 .8em}
+.prose ul{margin:.3em 0 .8em 1.4em;padding:0}
+.prose li{margin-bottom:.2em}
+sup.ref{line-height:1;font-size:.72em;white-space:nowrap}
+.ambox{display:flex;gap:12px;align-items:flex-start;background:var(--box);border:1px solid var(--line-soft);border-left:10px solid var(--amb-border);padding:8px 12px;margin:0 0 14px;font-size:.88rem}
+.ambox .ic{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--amb-border);display:grid;place-items:center;font-weight:700;color:var(--amb-border)}
+.infobox{float:right;clear:right;width:300px;margin:0 0 14px 18px;border:1px solid var(--line);background:var(--box);font-size:.84rem;line-height:1.5;border-collapse:collapse}
+.infobox caption{font-weight:700;font-size:1.05rem;padding:6px 8px;line-height:1.4}
+.infobox th,.infobox td{text-align:left;vertical-align:top;padding:5px 8px;border-top:1px solid var(--line-soft)}
+.infobox th{width:42%;font-weight:700}
+ol.refs{font-size:.84rem;line-height:1.55;padding-left:2em;columns:2 26em;column-gap:2em}
+ol.refs li{margin-bottom:6px;break-inside:avoid}
+ol.refs .back a{font-weight:700;margin-right:2px}
+li:target,sup:target{background:var(--hi)}
+:target{scroll-margin-top:12px}
+.catlinks{clear:both;border:1px solid var(--line);background:var(--box);padding:6px 10px;margin-top:24px;font-size:.84rem}
+.catlinks ul{display:inline;list-style:none;margin:0;padding:0}
+.catlinks li{display:inline} .catlinks li+li::before{content:" | ";color:var(--muted)}
+.wikitext{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.8rem;line-height:1.55;background:var(--box);border:1px solid var(--line-soft);padding:12px;overflow:auto;max-height:75vh;white-space:pre-wrap;word-break:break-word}
+.note{font-size:.88rem;color:var(--muted)}
+.btn{font:inherit;font-size:.8rem;padding:2px 10px;border:1px solid var(--line);background:var(--box);color:var(--fg);border-radius:2px;cursor:pointer}
+details.mtoc{display:none;border:1px solid var(--line-soft);background:var(--box);padding:6px 10px;margin:0 0 12px;font-size:.88rem}
+details.mtoc summary{cursor:pointer;font-weight:700}
+details.mtoc ul{list-style:none;margin:6px 0 2px;padding:0} details.mtoc li{margin:4px 0} details.mtoc li.sub{padding-left:12px}
+
+.mp{border:1px solid var(--line-soft);background:var(--box);padding:12px 16px;margin-bottom:16px}
+.mp h2{font-family:var(--f-head);font-weight:400;font-size:1.25rem;margin:0 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line-soft)}
+.mp ul{margin:0;padding-left:1.2em} .mp li{margin:.35em 0}
+.mp .desc{color:var(--muted);font-size:.88rem}
+
+.foot{border-top:1px solid var(--line-soft);font-size:.78rem;color:var(--muted);padding-block:14px 28px;margin-top:8px}
+.foot p{margin:.3em 0}
+
+@media (max-width:1000px){ .cols{grid-template-columns:minmax(0,1fr)} .rail{display:none} details.mtoc{display:block} }
+@media (max-width:640px){ .infobox{float:none;width:100%;margin:0 0 14px} .draft{margin-left:0} h1.fh{font-size:1.5rem} ol.refs{columns:1} }
+</style>
+</head>
+<body>
+
+<div class="page">
+<header class="hdr">
+  <a class="logo" href="#home"><span class="mark">జ్ఞా</span><span class="wm">తెలుగు ముసాయిదా వికీ<small>OKI · Missing Knowledge Library</small></span></a>
+  <form class="search" id="sf" role="search"><input id="q" type="search" placeholder="ముసాయిదా వ్యాసాల్లో వెతకండి" aria-label="వెతకండి"><button type="submit">వెతుకు</button></form>
+  <span class="draft">తాత్కాలిక సాండ్‌బాక్స్</span>
+</header>
+
+<div class="cols">
+  <nav class="rail" aria-label="విషయ సూచిక">
+    <div id="rail-home"><h4>నావిగేషన్</h4><ul><li><a href="#home">మొదటి పేజీ</a></li><li><a href="#delimitation-bill-2026">నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026</a></li></ul></div>
+    <div id="rail-art" hidden><h4>విషయ సూచిక</h4><ul><li><a href="#top">(మొదలు)</a></li><li><a href="#s1">నేపథ్యం</a></li><li class="sub"><a href="#s1-1">తొలి పునర్విభజనలు</a></li><li class="sub"><a href="#s1-2">సీట్ల సంఖ్య స్తంభన</a></li><li class="sub"><a href="#s1-3">ఏప్రిల్ 2026 బిల్లులు</a></li><li class="sub"><a href="#s1-4">మారిన రాజకీయ పరిస్థితులు</a></li><li><a href="#s2">ప్రతిపాదనలు</a></li><li><a href="#s3">మహిళా రిజర్వేషన్లతో అనుసంధానం</a></li><li><a href="#s4">పార్లమెంటులో ప్రక్రియ</a></li><li><a href="#s5">రాజకీయ పార్టీల వైఖరి</a></li><li class="sub"><a href="#s5-1">మద్దతు</a></li><li class="sub"><a href="#s5-2">వ్యతిరేకత</a></li><li class="sub"><a href="#s5-3">చెన్నై సమావేశం</a></li><li><a href="#s6">విమర్శలు</a></li><li><a href="#s7">ఇవీ చూడండి</a></li><li><a href="#refs">మూలాలు</a></li></ul></div>
+  </nav>
+
+  <main class="content">
+    <section data-view="home" hidden>
+      <h1 class="fh">మొదటి పేజీ</h1>
+      <div class="tabs"><div><a class="on" href="#home">మొదటి పేజీ</a></div><div></div></div>
+      <p class="tagline">తెలుగు వార్తల్లో కనిపిస్తూ తెలుగు వికీపీడియాలో ఇంకా లేని అంశాలపై, తెలుగు మూలాలతో రాసిన ముసాయిదా వ్యాసాలు. సమీక్ష తరువాత ఇవి తెలుగు వికీపీడియాకు చేరతాయి.</p>
+      <div class="mp"><h2>ముసాయిదా వ్యాసాలు</h2><ul>
+        <li><a href="#delimitation-bill-2026"><b>నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026</b></a><br><span class="desc">రాజకీయాలు · 9 తెలుగు మూలాలు · చివరి మార్పు 30 నవంబరు 2026</span></li>
+      </ul></div>
+      <div class="mp"><h2>ఈ సాండ్‌బాక్స్ గురించి</h2><p class="note" style="margin:0">ఇది Open Knowledge Initiatives (IIIT హైదరాబాద్) నడిపే తాత్కాలిక ముసాయిదా స్థలం; ఇది వికీపీడియా కాదు. ప్రతి వ్యాసం వికీపాఠ్యం రూపంలోనూ అందుబాటులో ఉంది.</p></div>
+    </section>
+
+    <section data-view="delimitation-bill-2026" hidden>
+      <h1 class="fh" id="top">నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026</h1>
+      <div class="tabs"><div><a class="on" href="#delimitation-bill-2026">వ్యాసం</a></div><div><a class="on" href="#delimitation-bill-2026">చదువు</a><a href="#delimitation-bill-2026-source">వికీపాఠ్యం చూడు</a></div></div>
+      <p class="tagline">తెలుగు ముసాయిదా వికీ నుండి · వికీపీడియాలో ఇంకా ప్రచురించలేదు</p>
+      <details class="mtoc"><summary>విషయ సూచిక</summary><ul><li><a href="#s1">నేపథ్యం</a></li><li class="sub"><a href="#s1-1">తొలి పునర్విభజనలు</a></li><li class="sub"><a href="#s1-2">సీట్ల సంఖ్య స్తంభన</a></li><li class="sub"><a href="#s1-3">ఏప్రిల్ 2026 బిల్లులు</a></li><li class="sub"><a href="#s1-4">మారిన రాజకీయ పరిస్థితులు</a></li><li><a href="#s2">ప్రతిపాదనలు</a></li><li><a href="#s3">మహిళా రిజర్వేషన్లతో అనుసంధానం</a></li><li><a href="#s4">పార్లమెంటులో ప్రక్రియ</a></li><li><a href="#s5">రాజకీయ పార్టీల వైఖరి</a></li><li class="sub"><a href="#s5-1">మద్దతు</a></li><li class="sub"><a href="#s5-2">వ్యతిరేకత</a></li><li class="sub"><a href="#s5-3">చెన్నై సమావేశం</a></li><li><a href="#s6">విమర్శలు</a></li><li><a href="#s7">ఇవీ చూడండి</a></li><li><a href="#refs">మూలాలు</a></li></ul></details>
+      <div class="ambox"><span class="ic">!</span><div>ఈ వ్యాసం <b>ప్రస్తుత ఘటన</b> గురించి. లోక్‌సభ ఓటింగ్ 1 డిసెంబరు 2026న జరగనుంది; ఫలితం వచ్చాక సమాచారం త్వరగా మారవచ్చు.</div></div>
+      <div class="prose">
+        <table class="infobox"><caption>నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026</caption><tr><th>శాసనవ్యవస్థ</th><td><a class="wl" href="https://te.wikipedia.org/wiki/భారత_పార్లమెంట్" target="_blank" rel="noopener">భారత పార్లమెంట్</a></td></tr><tr><th>వర్తించే ప్రాంతం</th><td>భారతదేశం</td></tr><tr><th>ప్రవేశపెట్టినవారు</th><td><a class="wl" href="https://te.wikipedia.org/wiki/అర్జున్_రామ్_మేఘవాల్" target="_blank" rel="noopener">అర్జున్ రామ్ మేఘవాల్</a></td></tr><tr><th>ప్రవేశపెట్టిన తేదీ</th><td>30 నవంబరు 2026 (<a class="wl" href="https://te.wikipedia.org/wiki/లోక్‌సభ" target="_blank" rel="noopener">లోక్‌సభ</a>)</td></tr><tr><th>స్థితి</th><td>పార్లమెంటు పరిశీలనలో</td></tr></table>
+        <p><b>నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026</b> (డీలిమిటేషన్ (సెకండ్) బిల్లు, 2026) భారతదేశంలో <a class="wl" href="https://te.wikipedia.org/wiki/లోక్‌సభ" target="_blank" rel="noopener">లోక్‌సభ</a>, రాష్ట్రాల శాసనసభల నియోజకవర్గాల సంఖ్యను పెంచి, వాటి సరిహద్దులను మార్చేందుకు కేంద్ర ప్రభుత్వం 2026లో తీసుకువచ్చిన బిల్లు.<sup class="ref"><a href="#cite-1" id="r-bbc29-1">[1]</a></sup> దీనితో పాటు రాజ్యాంగ (132వ సవరణ) బిల్లు, కేంద్రపాలిత ప్రాంతాలకు సంబంధించిన మరో బిల్లును కూడా ప్రభుత్వం పార్లమెంటు ముందుకు తెచ్చింది.<sup class="ref"><a href="#cite-2" id="r-eenadu28-1">[2]</a></sup> ప్రతి రాష్ట్రంలో లోక్‌సభ స్థానాలను 50 శాతం పెంచడం, రాష్ట్రాల వారీ స్థానాల సంఖ్యను 2051 వరకు యథాతథంగా ఉంచడం, 2029 సార్వత్రిక ఎన్నికల నుంచి చట్టసభల్లో మహిళలకు 33 శాతం రిజర్వేషన్లు అమలు చేయడం ఈ బిల్లుల ప్రధాన ప్రతిపాదనలు.<sup class="ref"><a href="#cite-2" id="r-eenadu28-2">[2]</a></sup></p>
+<p>ఇదే అంశంపై 2026 ఏప్రిల్‌లో తెచ్చిన తొలి బిల్లులు లోక్‌సభలో అవసరమైన మూడింట రెండొంతుల మెజారిటీ పొందలేక వీగిపోయాయి.<sup class="ref"><a href="#cite-1" id="r-bbc29-2">[1]</a></sup> సవరించిన బిల్లులను కేంద్ర న్యాయశాఖ మంత్రి <a class="wl" href="https://te.wikipedia.org/wiki/అర్జున్_రామ్_మేఘవాల్" target="_blank" rel="noopener">అర్జున్ రామ్ మేఘవాల్</a> 30 నవంబరు 2026న లోక్‌సభలో ప్రవేశపెట్టాడు.<sup class="ref"><a href="#cite-3" id="r-ntnews30-1">[3]</a></sup></p>
+<h2 id="s1">నేపథ్యం</h2>
+<h3 id="s1-1">తొలి పునర్విభజనలు</h3>
+<p>భారతదేశంలో నియోజకవర్గాల పునర్విభజన ప్రక్రియ బ్రిటిషు పాలనలోనే మొదలైంది. భారత ప్రభుత్వ చట్టం, 1935 ద్వారా ఎన్నికల వ్యవస్థ ఏర్పడిన తరువాత 1936లో సర్ లారీ హామండ్ నేతృత్వంలో డీలిమిటేషన్ కమిషన్ ఏర్పాటైంది.<sup class="ref"><a href="#cite-4" id="r-aj29-1">[4]</a></sup> స్వాతంత్ర్యం తరువాత 1951 సార్వత్రిక ఎన్నికలకు ముందు నియోజకవర్గాల సరిహద్దులను ప్రాథమికంగా నిర్ధారించారు. ఆ తరువాత 1951, 1961, 1971 <a class="wl" href="https://te.wikipedia.org/wiki/భారత_జనాభా_లెక్కలు" target="_blank" rel="noopener">జనాభా లెక్కల</a> ఆధారంగా 1952, 1963, 1973 సంవత్సరాల్లో వరుసగా మూడు <a class="wl" href="https://te.wikipedia.org/wiki/డీలిమిటేషన్_కమిషన్_ఆఫ్_ఇండియా" target="_blank" rel="noopener">డీలిమిటేషన్ కమిషన్లు</a> ఏర్పాటై, పెరిగిన జనాభాకు అనుగుణంగా పార్లమెంటు, శాసనసభ స్థానాలను, వాటి సరిహద్దులను నిర్ణయించాయి.<sup class="ref"><a href="#cite-4" id="r-aj29-2">[4]</a></sup></p>
+<h3 id="s1-2">సీట్ల సంఖ్య స్తంభన</h3>
+<p>1976లో దేశంలో అత్యవసర పరిస్థితి అమలులో ఉన్న సమయంలో, <a class="wl" href="https://te.wikipedia.org/wiki/1971_భారత_జనాభా_లెక్కలు" target="_blank" rel="noopener">1971 జనాభా లెక్కల</a> ఆధారంగా రాష్ట్రాలకు జరిగిన లోక్‌సభ సీట్ల కేటాయింపును 25 ఏళ్ల పాటు స్తంభింపజేస్తూ పార్లమెంటు రాజ్యాంగ సవరణను ఆమోదించింది. జనాభా పెరుగుదలను నియంత్రించిన దక్షిణాది రాష్ట్రాలకు జనాభా ప్రాతిపదికన సీట్ల కేటాయింపు వల్ల అన్యాయం జరగవచ్చనేది ఇందుకు కారణం.<sup class="ref"><a href="#cite-4" id="r-aj29-3">[4]</a></sup></p>
+<p>2001లో <a class="wl" href="https://te.wikipedia.org/wiki/అటల్_బిహారీ_వాజపేయి" target="_blank" rel="noopener">అటల్ బిహారీ వాజపేయి</a> ప్రభుత్వం 84వ రాజ్యాంగ సవరణ ద్వారా ఈ స్తంభనను 2026 తరువాత జరిగే తొలి జనగణన వరకు పొడిగించింది. జనాభాను నియంత్రించిన రాష్ట్రాలకు అన్యాయం జరగకూడదనే ఈ నిర్ణయం తీసుకున్నట్లు అప్పటి న్యాయశాఖ మంత్రి <a class="wl" href="https://te.wikipedia.org/wiki/అరుణ్_జైట్లీ" target="_blank" rel="noopener">అరుణ్ జైట్లీ</a> పార్లమెంటులో చెప్పాడు. 2003లో 87వ రాజ్యాంగ సవరణ ద్వారా 2001 జనాభా లెక్కల ఆధారంగా సరిహద్దులను మాత్రమే మార్చే వీలు కలిగింది. 2002లో జస్టిస్ కుల్దీప్ సింగ్ నేతృత్వంలో ఏర్పడిన నాలుగో డీలిమిటేషన్ కమిషన్ సరిహద్దులను, షెడ్యూల్డ్ కులాలు, తెగల రిజర్వుడు స్థానాలను మార్చినా, లోక్‌సభ మొత్తం స్థానాల సంఖ్యలో మార్పు లేదు.<sup class="ref"><a href="#cite-4" id="r-aj29-4">[4]</a></sup></p>
+<h3 id="s1-3">ఏప్రిల్ 2026 బిల్లులు</h3>
+<p>కేంద్ర ప్రభుత్వం 16 ఏప్రిల్ 2026న మూడు బిల్లులను లోక్‌సభలో ప్రవేశపెట్టింది: రాజ్యాంగ (131వ సవరణ) బిల్లు, 2026; కేంద్రపాలిత ప్రాంతాల చట్టాల (సవరణ) బిల్లు, 2026; నియోజకవర్గాల పునర్విభజన బిల్లు, 2026. 2011 జనాభా లెక్కల ఆధారంగా లోక్‌సభ స్థానాలను పెంచాలని ఇవి ప్రతిపాదించాయి.<sup class="ref"><a href="#cite-1" id="r-bbc29-3">[1]</a></sup> రాష్ట్రాలకు గరిష్ఠంగా 815, కేంద్రపాలిత ప్రాంతాలకు 35, మొత్తం 850 వరకు స్థానాలను పెంచవచ్చని ఆ బిల్లులు పేర్కొన్నాయి.<sup class="ref"><a href="#cite-2" id="r-eenadu28-3">[2]</a></sup></p>
+<p>జనాభా ప్రాతిపదికన స్థానాలు పెంచితే దక్షిణాది రాష్ట్రాలు నష్టపోతాయనే విమర్శలు వచ్చాయి. ప్రతి రాష్ట్రంలో ప్రస్తుత స్థానాలను 50 శాతం పెంచుతామని కేంద్ర హోం మంత్రి <a class="wl" href="https://te.wikipedia.org/wiki/అమిత్_షా" target="_blank" rel="noopener">అమిత్ షా</a> లోక్‌సభలో ప్రకటించాడు. అయితే ఈ హామీ బిల్లులో లేదని <a class="wl" href="https://te.wikipedia.org/wiki/ద్రవిడ_మున్నేట్ర_కజగం" target="_blank" rel="noopener">డీఎంకే</a> సహా ప్రాంతీయ పార్టీలు బిల్లులను వ్యతిరేకించాయి.<sup class="ref"><a href="#cite-1" id="r-bbc29-4">[1]</a></sup><sup class="ref"><a href="#cite-2" id="r-eenadu28-4">[2]</a></sup> 17 ఏప్రిల్ 2026న జరిగిన ఓటింగ్‌లో హాజరైన 528 మంది సభ్యుల్లో 298 మంది అనుకూలంగా, 230 మంది వ్యతిరేకంగా ఓటు వేశారు. మూడింట రెండొంతుల మెజారిటీకి 352 ఓట్లు అవసరం కాగా 54 ఓట్లు తక్కువ రావడంతో బిల్లు వీగిపోయినట్లు స్పీకర్ ప్రకటించాడు.<sup class="ref"><a href="#cite-1" id="r-bbc29-5">[1]</a></sup></p>
+<h3 id="s1-4">మారిన రాజకీయ పరిస్థితులు</h3>
+<p>ఏప్రిల్, మే నెలల్లో జరిగిన ఐదు రాష్ట్రాల శాసనసభ ఎన్నికల తరువాత పార్లమెంటులో బలాబలాలు మారాయి. <a class="wl" href="https://te.wikipedia.org/wiki/తమిళనాడు" target="_blank" rel="noopener">తమిళనాడు</a>లో డీఎంకే ఓడిపోయి, <a class="wl" href="https://te.wikipedia.org/wiki/భారత_జాతీయ_కాంగ్రెస్" target="_blank" rel="noopener">కాంగ్రెస్</a> భాగస్వామిగా ఉన్న తమిళగ వెట్రి కళగం సంకీర్ణ ప్రభుత్వం ఏర్పడింది. దాంతో డీఎంకే ఇండియా కూటమి నుంచి బయటకు వచ్చింది. జూన్‌లో తృణమూల్ కాంగ్రెస్‌కు చెందిన 28 మంది లోక్‌సభ సభ్యుల్లో 20 మంది ఆ పార్టీని వీడారు.<sup class="ref"><a href="#cite-1" id="r-bbc29-6">[1]</a></sup> ఈ పరిణామాల తరువాత ప్రభుత్వం పాత బిల్లును సాంకేతికంగా ఉపసంహరించుకుని, సవరణలతో కొత్త బిల్లును రూపొందించింది.<sup class="ref"><a href="#cite-2" id="r-eenadu28-5">[2]</a></sup></p>
+<h2 id="s2">ప్రతిపాదనలు</h2>
+<p>కేంద్ర మంత్రివర్గం 27 నవంబరు 2026న సవరించిన బిల్లులను ఆమోదించింది.<sup class="ref"><a href="#cite-2" id="r-eenadu28-6">[2]</a></sup> బిల్లును సభలో పరిశీలనకు తీసుకోవాలని రాష్ట్రపతి <a class="wl" href="https://te.wikipedia.org/wiki/ద్రౌపది_ముర్ము" target="_blank" rel="noopener">ద్రౌపది ముర్ము</a> సిఫార్సు చేసినట్లు లోక్‌సభ సెక్రటరీ జనరల్ ప్రకటించాడు.<sup class="ref"><a href="#cite-1" id="r-bbc29-7">[1]</a></sup> బిల్లుల్లోని ప్రధాన అంశాలు:</p>
+<ul>
+<li>ప్రస్తుత జనగణనతో సంబంధం లేకుండా ప్రతి రాష్ట్రంలో లోక్‌సభ స్థానాలను 50 శాతం పెంచడం.<sup class="ref"><a href="#cite-2" id="r-eenadu28-7">[2]</a></sup> ఈ పెంపుతో లోక్‌సభ స్థానాల సంఖ్య 816కు చేరుతుందని మంత్రి అర్జున్ రామ్ మేఘవాల్ తెలిపాడు.<sup class="ref"><a href="#cite-1" id="r-bbc29-8">[1]</a></sup> శాసనసభ స్థానాలను కూడా 50 శాతం పెంచాలని బిల్లు ప్రతిపాదిస్తుంది.<sup class="ref"><a href="#cite-3" id="r-ntnews30-2">[3]</a></sup></li>
+<li>రాష్ట్రాల వారీ లోక్‌సభ స్థానాల సంఖ్యను, ప్రాతినిధ్య నిష్పత్తిని 25 ఏళ్ల పాటు, అంటే 2051 వరకు, మార్చకుండా ఉంచడం.<sup class="ref"><a href="#cite-2" id="r-eenadu28-8">[2]</a></sup></li>
+<li>కొత్త నియోజకవర్గాల సరిహద్దులను <a class="wl" href="https://te.wikipedia.org/wiki/2011_భారత_జనాభా_లెక్కలు" target="_blank" rel="noopener">2011 జనాభా లెక్కల</a> ఆధారంగా నిర్ణయించడం.<sup class="ref"><a href="#cite-2" id="r-eenadu28-9">[2]</a></sup></li>
+<li>పునర్విభజన కోసం కొత్తగా డీలిమిటేషన్ కమిషన్‌ను ఏర్పాటు చేయడం; కేంద్రపాలిత ప్రాంతాల్లో స్థానాల పెంపునకు ప్రత్యేక బిల్లు.<sup class="ref"><a href="#cite-2" id="r-eenadu28-10">[2]</a></sup></li>
+</ul>
+<h2 id="s3">మహిళా రిజర్వేషన్లతో అనుసంధానం</h2>
+<p>లోక్‌సభ, శాసనసభల్లో మహిళలకు 33 శాతం స్థానాలను కేటాయించే <a class="wl" href="https://te.wikipedia.org/wiki/నారీ_శక్తి_వందన్_అధినియమ్" target="_blank" rel="noopener">నారీ శక్తి వందన్ అధినియమ్</a> అమలును నియోజకవర్గాల పునర్విభజనతో ముడిపెట్టారు.<sup class="ref"><a href="#cite-4" id="r-aj29-5">[4]</a></sup> కొత్త బిల్లు చట్టమైన వెంటనే పునర్విభజన చేపట్టి, 2029 సార్వత్రిక ఎన్నికల్లో మహిళా రిజర్వేషన్లను అమలు చేయాలని ప్రభుత్వం ప్రతిపాదించింది. ఈ రిజర్వేషన్లు తొలుత 15 ఏళ్ల పాటు వర్తిస్తాయి; ప్రతి పునర్విభజన తరువాత రిజర్వుడు స్థానాలు మారుతూ (రొటేషన్) ఉంటాయి.<sup class="ref"><a href="#cite-2" id="r-eenadu28-11">[2]</a></sup> మహిళలకు స్థానాలు కేటాయించడం వల్ల పురుషులకు స్థానాలు తగ్గకుండా చూసే ప్రయత్నంగా దీన్ని చూడాలని రాజకీయ విశ్లేషకుడు పెంటపాటి పుల్లారావు అభిప్రాయపడ్డాడు.<sup class="ref"><a href="#cite-1" id="r-bbc29-9">[1]</a></sup></p>
+<h2 id="s4">పార్లమెంటులో ప్రక్రియ</h2>
+<p>మేఘవాల్ 30 నవంబరు 2026న, పార్లమెంటు ప్రత్యేక సమావేశాల తొలి రోజున, 132వ రాజ్యాంగ సవరణ బిల్లును లోక్‌సభలో ప్రవేశపెట్టాడు. విపక్ష సభ్యుల ఆందోళనతో స్పీకర్ <a class="wl" href="https://te.wikipedia.org/wiki/ఓం_బిర్లా" target="_blank" rel="noopener">ఓం బిర్లా</a> సభను మధ్యాహ్నం 12 గంటల వరకు వాయిదా వేశాడు. మూడు బిల్లులపై రెండు రోజుల్లో 14 గంటల పాటు చర్చ జరిపి, 1 డిసెంబరు సాయంత్రం 4 గంటలకు ఓటింగ్ నిర్వహించాలని నిర్ణయించారు.<sup class="ref"><a href="#cite-3" id="r-ntnews30-3">[3]</a></sup></p>
+<p>రాజ్యాంగ సవరణ బిల్లు ఆమోదానికి సభకు హాజరై ఓటు వేసిన సభ్యుల్లో మూడింట రెండొంతుల మద్దతు అవసరం. బీబీసీ తెలుగు అంచనా ప్రకారం <a class="wl" href="https://te.wikipedia.org/wiki/భారతీయ_జనతా_పార్టీ" target="_blank" rel="noopener">భారతీయ జనతా పార్టీ</a>కి 241 మంది, <a class="wl" href="https://te.wikipedia.org/wiki/జాతీయ_ప్రజాస్వామ్య_కూటమి" target="_blank" rel="noopener">ఎన్డీఏ</a> భాగస్వామ్య పక్షాలకు 60 మంది సభ్యులు ఉన్నారు; తృణమూల్ కాంగ్రెస్‌ను వీడిన 20 మంది సభ్యుల మద్దతుతో ఎన్డీఏ బలం 320కి చేరింది. డీఎంకే (22), <a class="wl" href="https://te.wikipedia.org/wiki/నేషనలిస్ట్_కాంగ్రెస్_పార్టీ_(శరద్_చంద్రపవార్)" target="_blank" rel="noopener">ఎన్సీపీ (ఎస్పీ)</a> (8), <a class="wl" href="https://te.wikipedia.org/wiki/యువజన_శ్రామిక_రైతు_కాంగ్రెస్_పార్టీ" target="_blank" rel="noopener">వైఎస్సార్సీపీ</a> (4) మద్దతు కూడా కలిపితే ఈ సంఖ్య 354కు చేరవచ్చు.<sup class="ref"><a href="#cite-1" id="r-bbc29-10">[1]</a></sup></p>
+<h2 id="s5">రాజకీయ పార్టీల వైఖరి</h2>
+<h3 id="s5-1">మద్దతు</h3>
+<p>డీఎంకే, <a class="wl" href="https://te.wikipedia.org/wiki/భారత్_రాష్ట్ర_సమితి" target="_blank" rel="noopener">బీఆర్ఎస్</a>, ఎన్సీపీ (శరద్ పవార్) పార్టీలు బిల్లుకు మద్దతు ప్రకటించాయి; <a class="wl" href="https://te.wikipedia.org/wiki/రాజ్యసభ" target="_blank" rel="noopener">రాజ్యసభ</a>లోనూ మద్దతు ఇస్తామని బీఆర్ఎస్ తెలిపింది. వైఎస్సార్సీపీ కూడా మద్దతు ప్రకటించింది. ఎన్డీఏ భాగస్వాములుగా <a class="wl" href="https://te.wikipedia.org/wiki/తెలుగుదేశం_పార్టీ" target="_blank" rel="noopener">తెలుగుదేశం పార్టీ</a>, <a class="wl" href="https://te.wikipedia.org/wiki/జనసేన_పార్టీ" target="_blank" rel="noopener">జనసేన</a>, <a class="wl" href="https://te.wikipedia.org/wiki/జనతాదళ్_(యునైటెడ్)" target="_blank" rel="noopener">జేడీయూ</a> మద్దతు ఇవ్వనున్నాయి.<sup class="ref"><a href="#cite-5" id="r-bbc28-1">[5]</a></sup></p>
+<h3 id="s5-2">వ్యతిరేకత</h3>
+<p>కాంగ్రెస్ పార్టీతో పాటు సమాజ్‌వాదీ పార్టీ, ఆర్జేడీ, తృణమూల్ కాంగ్రెస్, పీడీపీ, శివసేన (యూబీటీ) బిల్లును వ్యతిరేకిస్తున్నాయి. "543 స్థానాల్లో సరిహద్దులు మార్చడం ద్వారా రాజకీయ మార్పు తేవచ్చు. 850 స్థానాలు ఉంటే ప్రభుత్వం తనకు ఇష్టం వచ్చినట్లు పనిచేస్తుంది" అని లోక్‌సభలో ప్రతిపక్ష నేత <a class="wl" href="https://te.wikipedia.org/wiki/రాహుల్_గాంధీ" target="_blank" rel="noopener">రాహుల్ గాంధీ</a> అన్నాడు. బిల్లు షెడ్యూల్డ్ కులాలు, షెడ్యూల్డ్ తెగల ప్రయోజనాలకు వ్యతిరేకమని కాంగ్రెస్ అధ్యక్షుడు <a class="wl" href="https://te.wikipedia.org/wiki/మల్లికార్జున్_ఖర్గే" target="_blank" rel="noopener">మల్లికార్జున్ ఖర్గే</a> అన్నాడు.<sup class="ref"><a href="#cite-6" id="r-bbc29b-1">[6]</a></sup></p>
+<h3 id="s5-3">చెన్నై సమావేశం</h3>
+<p>బిల్లుకు మద్దతు ఉపసంహరించుకోవాలని డీఎంకేను కోరేందుకు <a class="wl" href="https://te.wikipedia.org/wiki/సోనియా_గాంధీ" target="_blank" rel="noopener">సోనియా గాంధీ</a>, రాహుల్ గాంధీ, మల్లికార్జున్ ఖర్గే 29 నవంబరు 2026న చెన్నైలో డీఎంకే అధినేత <a class="wl" href="https://te.wikipedia.org/wiki/ఎం._కె._స్టాలిన్" target="_blank" rel="noopener">ఎం. కె. స్టాలిన్</a>‌ను కలిశారు. ఈ చర్చలు ఫలించలేదు.<sup class="ref"><a href="#cite-7" id="r-bbc29c-1">[7]</a></sup> తెలంగాణ ముఖ్యమంత్రి <a class="wl" href="https://te.wikipedia.org/wiki/ఎనుముల_రేవంత్_రెడ్డి" target="_blank" rel="noopener">ఎనుముల రేవంత్ రెడ్డి</a> కూడా ఈ సమావేశంలో పాల్గొన్నాడు.<sup class="ref"><a href="#cite-8" id="r-v6-1">[8]</a></sup> "బిల్లు ఆమోదం పొందకపోతే తమిళనాడు తన కనీస రాజకీయ రక్షణను కోల్పోతుంది" అని, బిల్లుకు మద్దతు ఇవ్వడం తప్ప మరో ప్రత్యామ్నాయం లేదని స్టాలిన్ సమావేశం అనంతరం చెప్పాడు.<sup class="ref"><a href="#cite-7" id="r-bbc29c-2">[7]</a></sup></p>
+<h2 id="s6">విమర్శలు</h2>
+<p>బిల్లులను పార్లమెంటులో ప్రవేశపెట్టే ప్రక్రియను వాయిదా వేయాలని, ముసాయిదాపై కనీసం 30 రోజుల పాటు ప్రజాభిప్రాయ సేకరణ జరపాలని కొందరు మాజీ సివిల్ సర్వెంట్లు, విద్యావేత్తలు, రాజ్యాంగ నిపుణులు పార్లమెంటరీ వ్యవహారాల మంత్రి <a class="wl" href="https://te.wikipedia.org/wiki/కిరెణ్_రిజిజు" target="_blank" rel="noopener">కిరెణ్ రిజిజు</a>కు లేఖ రాశారు. డీలిమిటేషన్ కమిషన్ స్వయంప్రతిపత్తి, సభ్యుల నియామక ప్రక్రియపై కూడా వారు ఆందోళన వ్యక్తం చేశారు.<sup class="ref"><a href="#cite-9" id="r-ap7am-1">[9]</a></sup></p>
+<h2 id="s7">ఇవీ చూడండి</h2>
+<ul>
+<li><a class="wl" href="https://te.wikipedia.org/wiki/డీలిమిటేషన్_కమిషన్_ఆఫ్_ఇండియా" target="_blank" rel="noopener">డీలిమిటేషన్ కమిషన్ ఆఫ్ ఇండియా</a></li>
+<li><a class="wl" href="https://te.wikipedia.org/wiki/డీలిమిటేషన్_చట్టం,_2002" target="_blank" rel="noopener">డీలిమిటేషన్ చట్టం, 2002</a></li>
+<li><a class="wl" href="https://te.wikipedia.org/wiki/నారీ_శక్తి_వందన్_అధినియమ్" target="_blank" rel="noopener">నారీ శక్తి వందన్ అధినియమ్</a></li>
+<li><a class="wl" href="https://te.wikipedia.org/wiki/మహిళా_రిజర్వేషన్_బిల్లు_(2010)" target="_blank" rel="noopener">మహిళా రిజర్వేషన్ బిల్లు (2010)</a></li>
+<li><a class="wl" href="https://te.wikipedia.org/wiki/ఆంధ్రప్రదేశ్_పునర్వ్యవస్థీకరణ_చట్టం,_2014" target="_blank" rel="noopener">ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014</a></li>
+</ul>
+<h2 id="refs">మూలాలు</h2><ol class="refs"><li id="cite-1"><span class="back"><a href="#r-bbc29-1">a</a> <a href="#r-bbc29-2">b</a> <a href="#r-bbc29-3">c</a> <a href="#r-bbc29-4">d</a> <a href="#r-bbc29-5">e</a> <a href="#r-bbc29-6">f</a> <a href="#r-bbc29-7">g</a> <a href="#r-bbc29-8">h</a> <a href="#r-bbc29-9">i</a> <a href="#r-bbc29-10">j</a></span> <a href="https://www.bbc.com/telugu/articles/cj62pnen01ypo" target="_blank" rel="noopener">“డీలిమిటేషన్ బిల్లు: ఏప్రిల్‌లో కుదరని లెక్కను నవంబర్‌లో సరిచేస్తున్నారా? ఈ 7 నెలల్లో ఏం మారింది”</a>. <i>బీబీసీ తెలుగు</i>. 2026-11-29. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-2"><span class="back"><a href="#r-eenadu28-1">a</a> <a href="#r-eenadu28-2">b</a> <a href="#r-eenadu28-3">c</a> <a href="#r-eenadu28-4">d</a> <a href="#r-eenadu28-5">e</a> <a href="#r-eenadu28-6">f</a> <a href="#r-eenadu28-7">g</a> <a href="#r-eenadu28-8">h</a> <a href="#r-eenadu28-9">i</a> <a href="#r-eenadu28-10">j</a> <a href="#r-eenadu28-11">k</a></span> <a href="https://www.eenadu.net/telugu-news/india/union-cabinet-clears-delimitation-bill/0799/126216526" target="_blank" rel="noopener">“Delimitation Bill: అన్ని రాష్ట్రాల్లో 50% సీట్ల పెంపు”</a>. <i>ఈనాడు</i>. 2026-11-28. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-3"><span class="back"><a href="#r-ntnews30-1">a</a> <a href="#r-ntnews30-2">b</a> <a href="#r-ntnews30-3">c</a></span> <a href="https://www.ntnews.com/national/lok-sabha-delimitation-bill-tabled-in-loksabha-tomarrow-4-pm-voting-2572776" target="_blank" rel="noopener">“Lok Sabha: లోక్‌సభలో డీలిమిటేషన్ బిల్లును ప్రవేశపెట్టిన కేంద్రం.. రేపు సాయంత్రం బిల్లుపై ఓటింగ్‌”</a>. <i>నమస్తే తెలంగాణ</i>. 2026-11-30. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-4"><span class="back"><a href="#r-aj29-1">a</a> <a href="#r-aj29-2">b</a> <a href="#r-aj29-3">c</a> <a href="#r-aj29-4">d</a> <a href="#r-aj29-5">e</a></span> <a href="https://www.andhrajyothy.com/2026/national/history-of-delimitation-in-india-from-1952-to-2001-explained-1580828.html" target="_blank" rel="noopener">“డీలిమిటేషన్‌కు సుదీర్ఘ చరిత్ర”</a>. <i>ఆంధ్రజ్యోతి</i>. 2026-11-29. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-5"><span class="back"><a href="#r-bbc28-1">^</a></span> <a href="https://www.bbc.com/telugu/articles/c9rkgjxvz8xjo" target="_blank" rel="noopener">“డీలిమిటేషన్: కొత్త బిల్లుపై ఎన్డీయేలో లేని ఏపీ, తెలంగాణ పార్టీలు ఏమంటున్నాయి”</a>. <i>బీబీసీ తెలుగు</i>. 2026-11-28. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-6"><span class="back"><a href="#r-bbc29b-1">^</a></span> <a href="https://www.bbc.com/telugu/articles/cq808l2dgjndo" target="_blank" rel="noopener">“డీలిమిటేషన్‌ బిల్లుపై విపక్షాల తలోదారి.. ఇండీ కూటమి మరింత బలహీనం కాబోతుందా?”</a>. <i>బీబీసీ తెలుగు</i>. 2026-11-29. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-7"><span class="back"><a href="#r-bbc29c-1">a</a> <a href="#r-bbc29c-2">b</a></span> <a href="https://www.bbc.com/telugu/articles/cxlyl97441n9o" target="_blank" rel="noopener">“నియోజకవర్గాల పునర్విభజన బిల్లు: చెన్నైలో స్టాలిన్‌ను కలిసిన సోనియా, రాహుల్”</a>. <i>బీబీసీ తెలుగు</i>. 2026-11-29. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-8"><span class="back"><a href="#r-v6-1">^</a></span> <a href="https://www.v6velugu.com/cm-revanth-reddy-comments-on-delimitation-in-meeting-with-tamilnadu-former-cm-stalin" target="_blank" rel="noopener">“డీలిమిటేషన్ పై స్టాలిన్ తో భేటీలో సీఎం రేవంత్ రెడ్డి వాదన ఇది..”</a>. <i>వీ6 వెలుగు</i>. 2026-11-29. సేకరించిన తేదీ 2026-11-30.</li><li id="cite-9"><span class="back"><a href="#r-ap7am-1">^</a></span> <a href="https://www.ap7am.com/tn/888459/at-least-30-days-must-be-given-on-delimitation-bills-demand-former-civil-servants" target="_blank" rel="noopener">“డీలిమిటేషన్ బిల్లులపై కనీసం 30 రోజుల గడువు ఇవ్వాలి: మాజీ సివిల్ సర్వెంట్లు, యాక్టివిస్టుల డిమాండ్”</a>. <i>ఏపీ7ఏఎం</i>. 2026-11-29. సేకరించిన తేదీ 2026-11-30.</li></ol>
+      </div>
+      <div class="catlinks">వర్గాలు: <ul><li><a href="https://te.wikipedia.org/wiki/వర్గం:భారత_రాజ్యాంగ_సవరణలు" target="_blank" rel="noopener">భారత రాజ్యాంగ సవరణలు</a></li><li><a href="https://te.wikipedia.org/wiki/వర్గం:భారత_పార్లమెంటు_చట్టాలు" target="_blank" rel="noopener">భారత పార్లమెంటు చట్టాలు</a></li><li><a href="https://te.wikipedia.org/wiki/వర్గం:భారతదేశంలో_ఎన్నికలు" target="_blank" rel="noopener">భారతదేశంలో ఎన్నికలు</a></li></ul></div>
+    </section>
+
+    <section data-view="delimitation-bill-2026-source" hidden>
+      <h1 class="fh">నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026: వికీపాఠ్యం</h1>
+      <div class="tabs"><div><a class="on" href="#delimitation-bill-2026">వ్యాసం</a></div><div><a href="#delimitation-bill-2026">చదువు</a><a class="on" href="#delimitation-bill-2026-source">వికీపాఠ్యం చూడు</a></div></div>
+      <p class="note">తెలుగు వికీపీడియాలో నేరుగా అతికించగల వికీపాఠ్యం. <button type="button" class="btn" id="cp">కాపీ చేయి</button> <span id="cpm"></span></p>
+      <pre class="wikitext" id="wt">{{Current}}
+{{Infobox legislation
+| legislature        = [[భారత పార్లమెంట్]]
+| territorial_extent = భారతదేశం
+| introduced_by      = [[అర్జున్ రామ్ మేఘవాల్]]
+| date_introduced    = 30 నవంబరు 2026 ([[లోక్‌సభ]])
+| status             = పార్లమెంటు పరిశీలనలో
+}}
+&#x27;&#x27;&#x27;నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026&#x27;&#x27;&#x27; (డీలిమిటేషన్ (సెకండ్) బిల్లు, 2026) భారతదేశంలో [[లోక్‌సభ]], రాష్ట్రాల శాసనసభల నియోజకవర్గాల సంఖ్యను పెంచి, వాటి సరిహద్దులను మార్చేందుకు కేంద్ర ప్రభుత్వం 2026లో తీసుకువచ్చిన బిల్లు.&lt;ref name=&quot;bbc29&quot;&gt;{{cite news |title=డీలిమిటేషన్ బిల్లు: ఏప్రిల్‌లో కుదరని లెక్కను నవంబర్‌లో సరిచేస్తున్నారా? ఈ 7 నెలల్లో ఏం మారింది |url=https://www.bbc.com/telugu/articles/cj62pnen01ypo |work=బీబీసీ తెలుగు |date=2026-11-29 |access-date=2026-11-30 |language=te}}&lt;/ref&gt; దీనితో పాటు రాజ్యాంగ (132వ సవరణ) బిల్లు, కేంద్రపాలిత ప్రాంతాలకు సంబంధించిన మరో బిల్లును కూడా ప్రభుత్వం పార్లమెంటు ముందుకు తెచ్చింది.&lt;ref name=&quot;eenadu28&quot;&gt;{{cite news |title=Delimitation Bill: అన్ని రాష్ట్రాల్లో 50% సీట్ల పెంపు |url=https://www.eenadu.net/telugu-news/india/union-cabinet-clears-delimitation-bill/0799/126216526 |work=ఈనాడు |date=2026-11-28 |access-date=2026-11-30 |language=te}}&lt;/ref&gt; ప్రతి రాష్ట్రంలో లోక్‌సభ స్థానాలను 50 శాతం పెంచడం, రాష్ట్రాల వారీ స్థానాల సంఖ్యను 2051 వరకు యథాతథంగా ఉంచడం, 2029 సార్వత్రిక ఎన్నికల నుంచి చట్టసభల్లో మహిళలకు 33 శాతం రిజర్వేషన్లు అమలు చేయడం ఈ బిల్లుల ప్రధాన ప్రతిపాదనలు.&lt;ref name=&quot;eenadu28&quot; /&gt;
+
+ఇదే అంశంపై 2026 ఏప్రిల్‌లో తెచ్చిన తొలి బిల్లులు లోక్‌సభలో అవసరమైన మూడింట రెండొంతుల మెజారిటీ పొందలేక వీగిపోయాయి.&lt;ref name=&quot;bbc29&quot; /&gt; సవరించిన బిల్లులను కేంద్ర న్యాయశాఖ మంత్రి [[అర్జున్ రామ్ మేఘవాల్]] 30 నవంబరు 2026న లోక్‌సభలో ప్రవేశపెట్టాడు.&lt;ref name=&quot;ntnews30&quot;&gt;{{cite news |title=Lok Sabha: లోక్‌సభలో డీలిమిటేషన్ బిల్లును ప్రవేశపెట్టిన కేంద్రం.. రేపు సాయంత్రం బిల్లుపై ఓటింగ్‌ |url=https://www.ntnews.com/national/lok-sabha-delimitation-bill-tabled-in-loksabha-tomarrow-4-pm-voting-2572776 |work=నమస్తే తెలంగాణ |date=2026-11-30 |access-date=2026-11-30 |language=te}}&lt;/ref&gt;
+
+== నేపథ్యం ==
+=== తొలి పునర్విభజనలు ===
+భారతదేశంలో నియోజకవర్గాల పునర్విభజన ప్రక్రియ బ్రిటిషు పాలనలోనే మొదలైంది. భారత ప్రభుత్వ చట్టం, 1935 ద్వారా ఎన్నికల వ్యవస్థ ఏర్పడిన తరువాత 1936లో సర్ లారీ హామండ్ నేతృత్వంలో డీలిమిటేషన్ కమిషన్ ఏర్పాటైంది.&lt;ref name=&quot;aj29&quot;&gt;{{cite news |title=డీలిమిటేషన్‌కు సుదీర్ఘ చరిత్ర |url=https://www.andhrajyothy.com/2026/national/history-of-delimitation-in-india-from-1952-to-2001-explained-1580828.html |work=ఆంధ్రజ్యోతి |date=2026-11-29 |access-date=2026-11-30 |language=te}}&lt;/ref&gt; స్వాతంత్ర్యం తరువాత 1951 సార్వత్రిక ఎన్నికలకు ముందు నియోజకవర్గాల సరిహద్దులను ప్రాథమికంగా నిర్ధారించారు. ఆ తరువాత 1951, 1961, 1971 [[భారత జనాభా లెక్కలు|జనాభా లెక్కల]] ఆధారంగా 1952, 1963, 1973 సంవత్సరాల్లో వరుసగా మూడు [[డీలిమిటేషన్ కమిషన్ ఆఫ్ ఇండియా|డీలిమిటేషన్ కమిషన్లు]] ఏర్పాటై, పెరిగిన జనాభాకు అనుగుణంగా పార్లమెంటు, శాసనసభ స్థానాలను, వాటి సరిహద్దులను నిర్ణయించాయి.&lt;ref name=&quot;aj29&quot; /&gt;
+
+=== సీట్ల సంఖ్య స్తంభన ===
+1976లో దేశంలో అత్యవసర పరిస్థితి అమలులో ఉన్న సమయంలో, [[1971 భారత జనాభా లెక్కలు|1971 జనాభా లెక్కల]] ఆధారంగా రాష్ట్రాలకు జరిగిన లోక్‌సభ సీట్ల కేటాయింపును 25 ఏళ్ల పాటు స్తంభింపజేస్తూ పార్లమెంటు రాజ్యాంగ సవరణను ఆమోదించింది. జనాభా పెరుగుదలను నియంత్రించిన దక్షిణాది రాష్ట్రాలకు జనాభా ప్రాతిపదికన సీట్ల కేటాయింపు వల్ల అన్యాయం జరగవచ్చనేది ఇందుకు కారణం.&lt;ref name=&quot;aj29&quot; /&gt;
+
+2001లో [[అటల్ బిహారీ వాజపేయి]] ప్రభుత్వం 84వ రాజ్యాంగ సవరణ ద్వారా ఈ స్తంభనను 2026 తరువాత జరిగే తొలి జనగణన వరకు పొడిగించింది. జనాభాను నియంత్రించిన రాష్ట్రాలకు అన్యాయం జరగకూడదనే ఈ నిర్ణయం తీసుకున్నట్లు అప్పటి న్యాయశాఖ మంత్రి [[అరుణ్ జైట్లీ]] పార్లమెంటులో చెప్పాడు. 2003లో 87వ రాజ్యాంగ సవరణ ద్వారా 2001 జనాభా లెక్కల ఆధారంగా సరిహద్దులను మాత్రమే మార్చే వీలు కలిగింది. 2002లో జస్టిస్ కుల్దీప్ సింగ్ నేతృత్వంలో ఏర్పడిన నాలుగో డీలిమిటేషన్ కమిషన్ సరిహద్దులను, షెడ్యూల్డ్ కులాలు, తెగల రిజర్వుడు స్థానాలను మార్చినా, లోక్‌సభ మొత్తం స్థానాల సంఖ్యలో మార్పు లేదు.&lt;ref name=&quot;aj29&quot; /&gt;
+
+=== ఏప్రిల్ 2026 బిల్లులు ===
+కేంద్ర ప్రభుత్వం 16 ఏప్రిల్ 2026న మూడు బిల్లులను లోక్‌సభలో ప్రవేశపెట్టింది: రాజ్యాంగ (131వ సవరణ) బిల్లు, 2026; కేంద్రపాలిత ప్రాంతాల చట్టాల (సవరణ) బిల్లు, 2026; నియోజకవర్గాల పునర్విభజన బిల్లు, 2026. 2011 జనాభా లెక్కల ఆధారంగా లోక్‌సభ స్థానాలను పెంచాలని ఇవి ప్రతిపాదించాయి.&lt;ref name=&quot;bbc29&quot; /&gt; రాష్ట్రాలకు గరిష్ఠంగా 815, కేంద్రపాలిత ప్రాంతాలకు 35, మొత్తం 850 వరకు స్థానాలను పెంచవచ్చని ఆ బిల్లులు పేర్కొన్నాయి.&lt;ref name=&quot;eenadu28&quot; /&gt;
+
+జనాభా ప్రాతిపదికన స్థానాలు పెంచితే దక్షిణాది రాష్ట్రాలు నష్టపోతాయనే విమర్శలు వచ్చాయి. ప్రతి రాష్ట్రంలో ప్రస్తుత స్థానాలను 50 శాతం పెంచుతామని కేంద్ర హోం మంత్రి [[అమిత్ షా]] లోక్‌సభలో ప్రకటించాడు. అయితే ఈ హామీ బిల్లులో లేదని [[ద్రవిడ మున్నేట్ర కజగం|డీఎంకే]] సహా ప్రాంతీయ పార్టీలు బిల్లులను వ్యతిరేకించాయి.&lt;ref name=&quot;bbc29&quot; /&gt;&lt;ref name=&quot;eenadu28&quot; /&gt; 17 ఏప్రిల్ 2026న జరిగిన ఓటింగ్‌లో హాజరైన 528 మంది సభ్యుల్లో 298 మంది అనుకూలంగా, 230 మంది వ్యతిరేకంగా ఓటు వేశారు. మూడింట రెండొంతుల మెజారిటీకి 352 ఓట్లు అవసరం కాగా 54 ఓట్లు తక్కువ రావడంతో బిల్లు వీగిపోయినట్లు స్పీకర్ ప్రకటించాడు.&lt;ref name=&quot;bbc29&quot; /&gt;
+
+=== మారిన రాజకీయ పరిస్థితులు ===
+ఏప్రిల్, మే నెలల్లో జరిగిన ఐదు రాష్ట్రాల శాసనసభ ఎన్నికల తరువాత పార్లమెంటులో బలాబలాలు మారాయి. [[తమిళనాడు]]లో డీఎంకే ఓడిపోయి, [[భారత జాతీయ కాంగ్రెస్|కాంగ్రెస్]] భాగస్వామిగా ఉన్న తమిళగ వెట్రి కళగం సంకీర్ణ ప్రభుత్వం ఏర్పడింది. దాంతో డీఎంకే ఇండియా కూటమి నుంచి బయటకు వచ్చింది. జూన్‌లో తృణమూల్ కాంగ్రెస్‌కు చెందిన 28 మంది లోక్‌సభ సభ్యుల్లో 20 మంది ఆ పార్టీని వీడారు.&lt;ref name=&quot;bbc29&quot; /&gt; ఈ పరిణామాల తరువాత ప్రభుత్వం పాత బిల్లును సాంకేతికంగా ఉపసంహరించుకుని, సవరణలతో కొత్త బిల్లును రూపొందించింది.&lt;ref name=&quot;eenadu28&quot; /&gt;
+
+== ప్రతిపాదనలు ==
+కేంద్ర మంత్రివర్గం 27 నవంబరు 2026న సవరించిన బిల్లులను ఆమోదించింది.&lt;ref name=&quot;eenadu28&quot; /&gt; బిల్లును సభలో పరిశీలనకు తీసుకోవాలని రాష్ట్రపతి [[ద్రౌపది ముర్ము]] సిఫార్సు చేసినట్లు లోక్‌సభ సెక్రటరీ జనరల్ ప్రకటించాడు.&lt;ref name=&quot;bbc29&quot; /&gt; బిల్లుల్లోని ప్రధాన అంశాలు:
+* ప్రస్తుత జనగణనతో సంబంధం లేకుండా ప్రతి రాష్ట్రంలో లోక్‌సభ స్థానాలను 50 శాతం పెంచడం.&lt;ref name=&quot;eenadu28&quot; /&gt; ఈ పెంపుతో లోక్‌సభ స్థానాల సంఖ్య 816కు చేరుతుందని మంత్రి అర్జున్ రామ్ మేఘవాల్ తెలిపాడు.&lt;ref name=&quot;bbc29&quot; /&gt; శాసనసభ స్థానాలను కూడా 50 శాతం పెంచాలని బిల్లు ప్రతిపాదిస్తుంది.&lt;ref name=&quot;ntnews30&quot; /&gt;
+* రాష్ట్రాల వారీ లోక్‌సభ స్థానాల సంఖ్యను, ప్రాతినిధ్య నిష్పత్తిని 25 ఏళ్ల పాటు, అంటే 2051 వరకు, మార్చకుండా ఉంచడం.&lt;ref name=&quot;eenadu28&quot; /&gt;
+* కొత్త నియోజకవర్గాల సరిహద్దులను [[2011 భారత జనాభా లెక్కలు|2011 జనాభా లెక్కల]] ఆధారంగా నిర్ణయించడం.&lt;ref name=&quot;eenadu28&quot; /&gt;
+* పునర్విభజన కోసం కొత్తగా డీలిమిటేషన్ కమిషన్‌ను ఏర్పాటు చేయడం; కేంద్రపాలిత ప్రాంతాల్లో స్థానాల పెంపునకు ప్రత్యేక బిల్లు.&lt;ref name=&quot;eenadu28&quot; /&gt;
+
+== మహిళా రిజర్వేషన్లతో అనుసంధానం ==
+లోక్‌సభ, శాసనసభల్లో మహిళలకు 33 శాతం స్థానాలను కేటాయించే [[నారీ శక్తి వందన్ అధినియమ్]] అమలును నియోజకవర్గాల పునర్విభజనతో ముడిపెట్టారు.&lt;ref name=&quot;aj29&quot; /&gt; కొత్త బిల్లు చట్టమైన వెంటనే పునర్విభజన చేపట్టి, 2029 సార్వత్రిక ఎన్నికల్లో మహిళా రిజర్వేషన్లను అమలు చేయాలని ప్రభుత్వం ప్రతిపాదించింది. ఈ రిజర్వేషన్లు తొలుత 15 ఏళ్ల పాటు వర్తిస్తాయి; ప్రతి పునర్విభజన తరువాత రిజర్వుడు స్థానాలు మారుతూ (రొటేషన్) ఉంటాయి.&lt;ref name=&quot;eenadu28&quot; /&gt; మహిళలకు స్థానాలు కేటాయించడం వల్ల పురుషులకు స్థానాలు తగ్గకుండా చూసే ప్రయత్నంగా దీన్ని చూడాలని రాజకీయ విశ్లేషకుడు పెంటపాటి పుల్లారావు అభిప్రాయపడ్డాడు.&lt;ref name=&quot;bbc29&quot; /&gt;
+
+== పార్లమెంటులో ప్రక్రియ ==
+మేఘవాల్ 30 నవంబరు 2026న, పార్లమెంటు ప్రత్యేక సమావేశాల తొలి రోజున, 132వ రాజ్యాంగ సవరణ బిల్లును లోక్‌సభలో ప్రవేశపెట్టాడు. విపక్ష సభ్యుల ఆందోళనతో స్పీకర్ [[ఓం బిర్లా]] సభను మధ్యాహ్నం 12 గంటల వరకు వాయిదా వేశాడు. మూడు బిల్లులపై రెండు రోజుల్లో 14 గంటల పాటు చర్చ జరిపి, 1 డిసెంబరు సాయంత్రం 4 గంటలకు ఓటింగ్ నిర్వహించాలని నిర్ణయించారు.&lt;ref name=&quot;ntnews30&quot; /&gt;
+
+రాజ్యాంగ సవరణ బిల్లు ఆమోదానికి సభకు హాజరై ఓటు వేసిన సభ్యుల్లో మూడింట రెండొంతుల మద్దతు అవసరం. బీబీసీ తెలుగు అంచనా ప్రకారం [[భారతీయ జనతా పార్టీ]]కి 241 మంది, [[జాతీయ ప్రజాస్వామ్య కూటమి|ఎన్డీఏ]] భాగస్వామ్య పక్షాలకు 60 మంది సభ్యులు ఉన్నారు; తృణమూల్ కాంగ్రెస్‌ను వీడిన 20 మంది సభ్యుల మద్దతుతో ఎన్డీఏ బలం 320కి చేరింది. డీఎంకే (22), [[నేషనలిస్ట్ కాంగ్రెస్ పార్టీ (శరద్ చంద్రపవార్)|ఎన్సీపీ (ఎస్పీ)]] (8), [[యువజన శ్రామిక రైతు కాంగ్రెస్ పార్టీ|వైఎస్సార్సీపీ]] (4) మద్దతు కూడా కలిపితే ఈ సంఖ్య 354కు చేరవచ్చు.&lt;ref name=&quot;bbc29&quot; /&gt;
+
+== రాజకీయ పార్టీల వైఖరి ==
+=== మద్దతు ===
+డీఎంకే, [[భారత్ రాష్ట్ర సమితి|బీఆర్ఎస్]], ఎన్సీపీ (శరద్ పవార్) పార్టీలు బిల్లుకు మద్దతు ప్రకటించాయి; [[రాజ్యసభ]]లోనూ మద్దతు ఇస్తామని బీఆర్ఎస్ తెలిపింది. వైఎస్సార్సీపీ కూడా మద్దతు ప్రకటించింది. ఎన్డీఏ భాగస్వాములుగా [[తెలుగుదేశం పార్టీ]], [[జనసేన పార్టీ|జనసేన]], [[జనతాదళ్ (యునైటెడ్)|జేడీయూ]] మద్దతు ఇవ్వనున్నాయి.&lt;ref name=&quot;bbc28&quot;&gt;{{cite news |title=డీలిమిటేషన్: కొత్త బిల్లుపై ఎన్డీయేలో లేని ఏపీ, తెలంగాణ పార్టీలు ఏమంటున్నాయి |url=https://www.bbc.com/telugu/articles/c9rkgjxvz8xjo |work=బీబీసీ తెలుగు |date=2026-11-28 |access-date=2026-11-30 |language=te}}&lt;/ref&gt;
+
+=== వ్యతిరేకత ===
+కాంగ్రెస్ పార్టీతో పాటు సమాజ్‌వాదీ పార్టీ, ఆర్జేడీ, తృణమూల్ కాంగ్రెస్, పీడీపీ, శివసేన (యూబీటీ) బిల్లును వ్యతిరేకిస్తున్నాయి. &quot;543 స్థానాల్లో సరిహద్దులు మార్చడం ద్వారా రాజకీయ మార్పు తేవచ్చు. 850 స్థానాలు ఉంటే ప్రభుత్వం తనకు ఇష్టం వచ్చినట్లు పనిచేస్తుంది&quot; అని లోక్‌సభలో ప్రతిపక్ష నేత [[రాహుల్ గాంధీ]] అన్నాడు. బిల్లు షెడ్యూల్డ్ కులాలు, షెడ్యూల్డ్ తెగల ప్రయోజనాలకు వ్యతిరేకమని కాంగ్రెస్ అధ్యక్షుడు [[మల్లికార్జున్ ఖర్గే]] అన్నాడు.&lt;ref name=&quot;bbc29b&quot;&gt;{{cite news |title=డీలిమిటేషన్‌ బిల్లుపై విపక్షాల తలోదారి.. ఇండీ కూటమి మరింత బలహీనం కాబోతుందా? |url=https://www.bbc.com/telugu/articles/cq808l2dgjndo |work=బీబీసీ తెలుగు |date=2026-11-29 |access-date=2026-11-30 |language=te}}&lt;/ref&gt;
+
+=== చెన్నై సమావేశం ===
+బిల్లుకు మద్దతు ఉపసంహరించుకోవాలని డీఎంకేను కోరేందుకు [[సోనియా గాంధీ]], రాహుల్ గాంధీ, మల్లికార్జున్ ఖర్గే 29 నవంబరు 2026న చెన్నైలో డీఎంకే అధినేత [[ఎం. కె. స్టాలిన్]]‌ను కలిశారు. ఈ చర్చలు ఫలించలేదు.&lt;ref name=&quot;bbc29c&quot;&gt;{{cite news |title=నియోజకవర్గాల పునర్విభజన బిల్లు: చెన్నైలో స్టాలిన్‌ను కలిసిన సోనియా, రాహుల్ |url=https://www.bbc.com/telugu/articles/cxlyl97441n9o |work=బీబీసీ తెలుగు |date=2026-11-29 |access-date=2026-11-30 |language=te}}&lt;/ref&gt; తెలంగాణ ముఖ్యమంత్రి [[ఎనుముల రేవంత్ రెడ్డి]] కూడా ఈ సమావేశంలో పాల్గొన్నాడు.&lt;ref name=&quot;v6&quot;&gt;{{cite news |title=డీలిమిటేషన్ పై స్టాలిన్ తో భేటీలో సీఎం రేవంత్ రెడ్డి వాదన ఇది.. |url=https://www.v6velugu.com/cm-revanth-reddy-comments-on-delimitation-in-meeting-with-tamilnadu-former-cm-stalin |work=వీ6 వెలుగు |date=2026-11-29 |access-date=2026-11-30 |language=te}}&lt;/ref&gt; &quot;బిల్లు ఆమోదం పొందకపోతే తమిళనాడు తన కనీస రాజకీయ రక్షణను కోల్పోతుంది&quot; అని, బిల్లుకు మద్దతు ఇవ్వడం తప్ప మరో ప్రత్యామ్నాయం లేదని స్టాలిన్ సమావేశం అనంతరం చెప్పాడు.&lt;ref name=&quot;bbc29c&quot; /&gt;
+
+== విమర్శలు ==
+బిల్లులను పార్లమెంటులో ప్రవేశపెట్టే ప్రక్రియను వాయిదా వేయాలని, ముసాయిదాపై కనీసం 30 రోజుల పాటు ప్రజాభిప్రాయ సేకరణ జరపాలని కొందరు మాజీ సివిల్ సర్వెంట్లు, విద్యావేత్తలు, రాజ్యాంగ నిపుణులు పార్లమెంటరీ వ్యవహారాల మంత్రి [[కిరెణ్ రిజిజు]]కు లేఖ రాశారు. డీలిమిటేషన్ కమిషన్ స్వయంప్రతిపత్తి, సభ్యుల నియామక ప్రక్రియపై కూడా వారు ఆందోళన వ్యక్తం చేశారు.&lt;ref name=&quot;ap7am&quot;&gt;{{cite news |title=డీలిమిటేషన్ బిల్లులపై కనీసం 30 రోజుల గడువు ఇవ్వాలి: మాజీ సివిల్ సర్వెంట్లు, యాక్టివిస్టుల డిమాండ్ |url=https://www.ap7am.com/tn/888459/at-least-30-days-must-be-given-on-delimitation-bills-demand-former-civil-servants |work=ఏపీ7ఏఎం |date=2026-11-29 |access-date=2026-11-30 |language=te}}&lt;/ref&gt;
+
+== ఇవీ చూడండి ==
+* [[డీలిమిటేషన్ కమిషన్ ఆఫ్ ఇండియా]]
+* [[డీలిమిటేషన్ చట్టం, 2002]]
+* [[నారీ శక్తి వందన్ అధినియమ్]]
+* [[మహిళా రిజర్వేషన్ బిల్లు (2010)]]
+* [[ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014]]
+
+== మూలాలు ==
+{{మూలాలజాబితా}}
+
+[[వర్గం:భారత రాజ్యాంగ సవరణలు]]
+[[వర్గం:భారత పార్లమెంటు చట్టాలు]]
+[[వర్గం:భారతదేశంలో ఎన్నికలు]]
+</pre>
+    </section>
+  </main>
+</div>
+
+<footer class="foot">
+  <p>ఈ పేజీ చివరి మార్పు 30 నవంబరు 2026. పాఠ్యం <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.te" target="_blank" rel="noopener">CC BY-SA 4.0</a> లైసెన్సు కింద లభిస్తుంది.</p>
+  <p>ఇది Open Knowledge Initiatives, IIIT హైదరాబాద్ నడిపే తాత్కాలిక ముసాయిదా సైట్; వికీపీడియా లేదా వికీమీడియా ఫౌండేషన్ సైట్ కాదు. వ్యాసాల్లోని లింకులు తెలుగు వికీపీడియా పేజీలకు వెళ్తాయి.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section[data-view]'));
+  var railHome=document.getElementById('rail-home'), railArt=document.getElementById('rail-art');
+  var cur=null;
+  function show(name){
+    secs.forEach(function(s){s.hidden=(s.getAttribute('data-view')!==name);});
+    var art=(name==='delimitation-bill-2026');
+    railArt.hidden=!art; railHome.hidden=art; cur=name;
+  }
+  function route(){
+    var h=decodeURIComponent((location.hash||'').slice(1));
+    var view=secs.filter(function(s){return s.getAttribute('data-view')===h;})[0];
+    if(view){ if(cur!==h){show(h);window.scrollTo(0,0);} return; }
+    var el=h&&document.getElementById(h);
+    if(el){ var s=el.closest('section[data-view]'); if(s){ var n=s.getAttribute('data-view'); if(cur!==n) show(n); el.scrollIntoView(); return; } }
+    if(!cur) show('home');
+  }
+  window.addEventListener('hashchange',route); route();
+  document.getElementById('sf').addEventListener('submit',function(e){
+    e.preventDefault(); var q=document.getElementById('q').value.trim();
+    var t='నియోజకవర్గాల పునర్విభజన (రెండు) బిల్లు, 2026';
+    location.hash=(!q||t.indexOf(q)>-1||/delim|పునర్విభజన|నియోజక|బిల్లు/i.test(q))?'delimitation-bill-2026':'home';
+  });
+  document.getElementById('cp').addEventListener('click',function(){
+    var w=document.getElementById('wt'), m=document.getElementById('cpm');
+    function sel(){var r=document.createRange();r.selectNodeContents(w);var s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='ఎంచుకున్నాం, Ctrl/Cmd+C నొక్కండి';}
+    try{navigator.clipboard.writeText(w.textContent).then(function(){m.textContent='కాపీ అయింది';},sel);}catch(e){sel();}
+  });
+})();
+</script>
+
+</body>
+</html>
