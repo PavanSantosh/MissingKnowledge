@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="kn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆ – Kannada draft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Serif+Kannada:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm encyclopedia proof, a reviewer's copy
+   IDEA: a printed galley of a Wikipedia page with the editor's margin notes
+   PICTURE: the article itself, set like the real page, first on screen
+   COLOUR and TYPE: white paper, ink, Wikipedia link blue, one ochre note marker; Noto Serif Kannada headings, Noto Sans Kannada body
+   LAYOUT: title + status strip, tabs, article column with contents rail above 900px */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141516);--ink:light-dark(#202122,#e8e6e3);--mute:light-dark(#54595d,#a2a9b1);--rule:light-dark(#c8ccd1,#3a3d40);--link:light-dark(#3366cc,#88a3e8);--note:light-dark(#fdf4dc,#2e2717);--noteb:light-dark(#b8860b,#d9a93a);--panel:light-dark(#f8f9fa,#1c1e20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans Kannada","Inter",sans-serif;overflow-x:clip}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+header{padding:28px max(5vw,16px) 0;max-width:1240px;margin:auto}
+h1{font:700 clamp(32px,5vw,46px)/1.15 "Noto Serif Kannada",serif;margin:0 0 6px;border-bottom:1px solid var(--rule);padding-bottom:10px}
+.status{display:flex;flex-wrap:wrap;gap:8px 18px;font:14px/1.5 Inter,sans-serif;color:var(--mute);margin:10px 0 0}
+.status b{color:var(--ink);font-weight:600}
+.flag{background:var(--note);border-left:3px solid var(--noteb);padding:8px 12px;margin:14px 0 0;font:14px/1.5 Inter,sans-serif}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--rule);margin-top:18px}
+nav.tabs a{flex:none;padding:10px 14px;font:600 14px Inter,sans-serif;color:var(--mute);border-bottom:2px solid transparent}
+nav.tabs a.on{color:var(--ink);border-color:var(--ink);text-decoration:none}
+main{max-width:1240px;margin:auto;padding:20px max(5vw,16px) 60px}
+.view{display:none}.view.on{display:block}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+@media(min-width:900px){.wrap{grid-template-columns:220px minmax(0,1fr)}.toc{position:sticky;top:16px;align-self:start}}
+.toc{font-size:14px;background:var(--panel);border:1px solid var(--rule);padding:12px 14px}
+.toc b{font-family:Inter,sans-serif}.toc ul{list-style:none;margin:6px 0 0;padding:0}.toc li.sub{padding-left:14px}
+article{max-width:780px}
+article h2{font:500 26px/1.3 "Noto Serif Kannada",serif;border-bottom:1px solid var(--rule);margin:30px 0 10px;padding-bottom:4px}
+article h3{font:700 18px/1.4 "Noto Sans Kannada",sans-serif;margin:22px 0 6px}
+article p{margin:0 0 14px}article ul{margin:0 0 14px;padding-left:22px}article li{margin-bottom:6px}
+sup.ref{font-size:11px;line-height:0}
+ol.refs{font-size:14px;line-height:1.6;padding-left:28px}ol.refs li{margin-bottom:6px}ol.refs .back{margin-right:4px}
+.catlinks{border:1px solid var(--rule);background:var(--panel);padding:8px 12px;font-size:14px;margin-top:24px}
+.catlinks ul{display:inline;padding:0}.catlinks li{display:inline;margin:0 8px;list-style:none}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 ui-monospace,Menlo,monospace;background:var(--panel);border:1px solid var(--rule);padding:14px;max-height:75vh;overflow:auto}
+button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.prose{max-width:760px;font:16px/1.65 Inter,"Noto Sans Kannada",sans-serif}
+table{border-collapse:collapse;width:100%;font:14px/1.55 Inter,"Noto Sans Kannada",sans-serif}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--panel)}
+td:first-child{white-space:nowrap;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header>
+<h1>ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆ</h1>
+<div class="status"><span><a href="./">← ಕನ್ನಡ ಲೇಖನಗಳು</a> · <a href="../">ಮುಖ್ಯ ಪುಟ</a></span><span><b>ಕನ್ನಡ ವಿಕಿಪೀಡಿಯ ಕರಡು</b></span><span>8 references: <b>5</b> Kannada, <b>2</b> official English, <b>1</b> other English</span><span>Drafted 7 Dec 2026 · Claude (AI) ಕರಡು</span></div>
+<div class="flag">ಇದು ಕನ್ನಡ ವಿಕಿಪೀಡಿಯಕ್ಕಾಗಿ ಸಿದ್ಧಪಡಿಸಿದ ಕರಡು ಲೇಖನ; ಕನ್ನಡ ವಿಕಿಪೀಡಿಯದಲ್ಲಿ ಇನ್ನೂ ಪ್ರಕಟವಾಗಿಲ್ಲ. This is a draft for Kannada Wikipedia; it has not been added to Wikipedia.</div>
+<nav class="tabs" aria-label="Views"><a href="#article" data-v="article">Article</a><a href="#wikitext" data-v="wikitext">Wikitext</a></nav>
+</header>
+<main>
+<section class="view" id="v-article"><div class="wrap"><aside class="toc"><b>ಪರಿವಿಡಿ</b><ul><li class=""><a href="#vb-s1">ವಿಟಮಿನ್ ಬಿ12ರ ಪಾತ್ರ</a></li><li class=""><a href="#vb-s2">ಕಾರಣಗಳು</a></li><li class=""><a href="#vb-s3">ಲಕ್ಷಣಗಳು ಮತ್ತು ಪರಿಣಾಮಗಳು</a></li><li class=""><a href="#vb-s4">ಪತ್ತೆ ಮತ್ತು ಚಿಕಿತ್ಸೆ</a></li><li class=""><a href="#vb-s5">ವ್ಯಾಪ್ತಿ</a></li><li class=""><a href="#vb-s6">ಇವನ್ನೂ ಗಮನಿಸಿ</a></li><li class=""><a href="#vb-refs">ಉಲ್ಲೇಖಗಳು</a></li></ul></aside><article><p><b>ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆ</b> ಎಂದರೆ ದೇಹದಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 (ಕೋಬಾಲಮಿನ್) ಪ್ರಮಾಣ ಅಗತ್ಯಕ್ಕಿಂತ ಕಡಿಮೆಯಾಗುವ ಸ್ಥಿತಿ. ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಉತ್ಪತ್ತಿ ಮತ್ತು ನರಮಂಡಲದ ಆರೋಗ್ಯಕ್ಕೆ ಈ ಜೀವಸತ್ವ ಅಗತ್ಯ. ಇದರ ಕೊರತೆಯಿಂದ ದೇಹವು ಅಸಹಜವಾಗಿ ದೊಡ್ಡದಾದ, ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದ ಕೆಂಪು ರಕ್ತ ಕಣಗಳನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ (ಮೆಗಾಲೋಬ್ಲಾಸ್ಟಿಕ್ ರಕ್ತಹೀನತೆ); ನರಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ತೊಂದರೆಗಳೂ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು.</p>
+<p>ಆಹಾರದಲ್ಲಿ ಪ್ರಾಣಿಜನ್ಯ ಪದಾರ್ಥಗಳ ಕೊರತೆ, ಹೊಟ್ಟೆ ಮತ್ತು ಕರುಳಿನಲ್ಲಿ ಜೀವಸತ್ವದ ಹೀರಿಕೆಯ ತೊಂದರೆ ಮತ್ತು ಕೆಲವು ಔಷಧಗಳು ಇದಕ್ಕೆ ಕಾರಣಗಳು. ಆಯಾಸ, ಕೈಕಾಲುಗಳ ಜೋಮು, ಸಮತೋಲನದ ತೊಂದರೆ ಮತ್ತು ಮರೆವು ಇದರ ಲಕ್ಷಣಗಳು. ರಕ್ತ ಪರೀಕ್ಷೆಯಿಂದ ಇದನ್ನು ಪತ್ತೆಹಚ್ಚಲಾಗುತ್ತದೆ. 2026ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಭಾರತೀಯ ವೈದ್ಯಕೀಯ ಸಂಶೋಧನಾ ಮಂಡಳಿಯ (ಐಸಿಎಂಆರ್) ರಾಷ್ಟ್ರೀಯ ಸಮೀಕ್ಷೆಯ ಪ್ರಕಾರ, ಭಾರತದಲ್ಲಿ ಸುಮಾರು ಮೂರನೇ ಎರಡರಷ್ಟು ಹದಿಹರೆಯದವರಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣ ನಿಗದಿತ ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಇತ್ತು. ಆದರೆ ರಕ್ತಹೀನತೆ ಇರುವವರಲ್ಲೂ ಇಲ್ಲದವರಲ್ಲೂ ಈ ಕೊರತೆ ಬಹುತೇಕ ಸಮಾನ ಪ್ರಮಾಣದಲ್ಲಿದ್ದುದರಿಂದ, ದೇಶದ ರಕ್ತಹೀನತೆಗೆ ಇದರ ಕೊಡುಗೆ ಸೀಮಿತ ಎಂದು ಸಮೀಕ್ಷೆ ಹೇಳಿದೆ.</p>
+<h2 id="vb-s1">ವಿಟಮಿನ್ ಬಿ12ರ ಪಾತ್ರ</h2>
+<p>ವಿಟಮಿನ್ ಬಿ12 ನೀರಿನಲ್ಲಿ ಕರಗುವ <a class="wl" href="https://kn.wikipedia.org/wiki/ಜೀವಸತ್ವಗಳು" target="_blank" rel="noopener">ಜೀವಸತ್ವ</a>. ನರ ಕೋಶಗಳು, <a class="wl" href="https://kn.wikipedia.org/wiki/ಕೆಂಪು_ರಕ್ತ_ಕಣ" target="_blank" rel="noopener">ಕೆಂಪು ರಕ್ತ ಕಣ</a>ಗಳು ಮತ್ತು ಡಿಎನ್‌ಎ ರಚನೆಗೆ ಇದು ಅಗತ್ಯ.<sup class="ref"><a href="#vb-cite-1" id="vb-r-tn-2026-10-29-1">[1]</a></sup><sup class="ref"><a href="#vb-cite-2" id="vb-r-etv-2026-08-03-1">[2]</a></sup> ದೇಹ ಸ್ವತಃ ಈ ಜೀವಸತ್ವವನ್ನು ತಯಾರಿಸುವುದಿಲ್ಲ; ಮಾಂಸ, ಮೀನು, ಮೊಟ್ಟೆ, <a class="wl" href="https://kn.wikipedia.org/wiki/ಹಾಲು" target="_blank" rel="noopener">ಹಾಲು</a> ಮತ್ತು ಹಾಲಿನ ಉತ್ಪನ್ನಗಳು ಹಾಗೂ ಜೀವಸತ್ವ ಸೇರಿಸಿದ (ಫೋರ್ಟಿಫೈಡ್) ಆಹಾರಗಳು ಇದರ ಮೂಲಗಳು.<sup class="ref"><a href="#vb-cite-3" id="vb-r-nhs-1">[3]</a></sup><sup class="ref"><a href="#vb-cite-4" id="vb-r-eedina-2026-11-27-1">[4]</a></sup> ಸಸ್ಯಜನ್ಯ ಆಹಾರಗಳಲ್ಲಿ ಇದು ಬಹುತೇಕ ಇರುವುದಿಲ್ಲ.<sup class="ref"><a href="#vb-cite-2" id="vb-r-etv-2026-08-03-2">[2]</a></sup></p>
+<h2 id="vb-s2">ಕಾರಣಗಳು</h2>
+<p>ಆಹಾರದಲ್ಲಿ ಪ್ರಾಣಿಜನ್ಯ ಪದಾರ್ಥಗಳು ಕಡಿಮೆ ಇರುವುದು ಅಥವಾ ದೇಹ ಜೀವಸತ್ವವನ್ನು ಸರಿಯಾಗಿ ಹೀರಿಕೊಳ್ಳದಿರುವುದು ಕೊರತೆಗೆ ಮುಖ್ಯ ಕಾರಣಗಳು.<sup class="ref"><a href="#vb-cite-4" id="vb-r-eedina-2026-11-27-2">[4]</a></sup> ಜಠರದ ಉರಿಯೂತ ಅಥವಾ ಜಠರದಲ್ಲಿ ಆಮ್ಲದ ಕೊರತೆ, ಪರ್ನಿಷಿಯಸ್ ರಕ್ತಹೀನತೆ, <a class="wl" href="https://kn.wikipedia.org/wiki/ಕ್ರೋನ್ಸ್_ಕಾಯಿಲೆ" target="_blank" rel="noopener">ಕ್ರೋನ್ಸ್ ಕಾಯಿಲೆ</a>, ಸೀಲಿಯಾಕ್ ಕಾಯಿಲೆ ಮತ್ತು ಜಠರದ ಬೈಪಾಸ್ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಹೀರಿಕೆಯ ತೊಂದರೆಗೆ ಕಾರಣವಾಗಬಹುದು.<sup class="ref"><a href="#vb-cite-1" id="vb-r-tn-2026-10-29-2">[1]</a></sup> ಪರ್ನಿಷಿಯಸ್ ರಕ್ತಹೀನತೆ ಎಂಬುದು ಹೀರಿಕೆಯನ್ನು ತಡೆಯುವ ಸ್ವರಕ್ಷಿತ (ಆಟೋಇಮ್ಯೂನ್) ಕಾಯಿಲೆ; ಬ್ರಿಟನ್‌ನಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆಗೆ ಇದೇ ಅತಿ ಸಾಮಾನ್ಯ ಕಾರಣ ಎಂದು ಅಲ್ಲಿನ ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಸೇವೆ (ಎನ್‌ಎಚ್‌ಎಸ್) ಹೇಳುತ್ತದೆ. ಸೆಳವು ನಿರೋಧಕ ಔಷಧಗಳು ಮತ್ತು ಜಠರದ ಆಮ್ಲ ಕಡಿಮೆ ಮಾಡುವ ಕೆಲವು ಔಷಧಗಳೂ ಕೊರತೆಗೆ ಕಾರಣವಾಗಬಹುದು.<sup class="ref"><a href="#vb-cite-3" id="vb-r-nhs-2">[3]</a></sup></p>
+<p>ವೃದ್ಧರು, <a class="wl" href="https://kn.wikipedia.org/wiki/ಸಸ್ಯಾಹಾರ" target="_blank" rel="noopener">ಸಸ್ಯಾಹಾರಿಗಳು</a>, ಜೀರ್ಣಾಂಗದ ತೊಂದರೆ ಇರುವವರು, ದೀರ್ಘಕಾಲ ಆಮ್ಲ ನಿಯಂತ್ರಕ ಔಷಧ ಸೇವಿಸುವವರು ಮತ್ತು <a class="wl" href="https://kn.wikipedia.org/wiki/ಮಧುಮೇಹ" target="_blank" rel="noopener">ಮಧುಮೇಹ</a>ಕ್ಕೆ ಬಳಸುವ ಮೆಟ್‌ಫಾರ್ಮಿನ್ ಸೇವಿಸುವವರಲ್ಲಿ ಕೊರತೆಯ ಅಪಾಯ ಹೆಚ್ಚು ಎಂದು ಆರೋಗ್ಯ ತಜ್ಞರು ಹೇಳುತ್ತಾರೆ.<sup class="ref"><a href="#vb-cite-2" id="vb-r-etv-2026-08-03-3">[2]</a></sup></p>
+<h2 id="vb-s3">ಲಕ್ಷಣಗಳು ಮತ್ತು ಪರಿಣಾಮಗಳು</h2>
+<p>ಆಯಾಸ, ತಲೆಸುತ್ತು, ಕೈಕಾಲುಗಳಲ್ಲಿ ಜೋಮು ಮತ್ತು ಜುಮ್ಮೆನಿಸುವಿಕೆ, ಸಮತೋಲನ ತಪ್ಪುವುದು, ಮರೆವು ಮತ್ತು ಏಕಾಗ್ರತೆಯ ಕೊರತೆ ಸಾಮಾನ್ಯವಾಗಿ ಕಾಣುವ ಲಕ್ಷಣಗಳು.<sup class="ref"><a href="#vb-cite-2" id="vb-r-etv-2026-08-03-4">[2]</a></sup><sup class="ref"><a href="#vb-cite-4" id="vb-r-eedina-2026-11-27-3">[4]</a></sup> ನಾಲಿಗೆ ನಯವಾಗಿ, ಕೆಂಪಾಗಿ ಅಥವಾ ನೋವಿನಿಂದ ಕೂಡಿರುವುದು (ಅಟ್ರೋಫಿಕ್ ಗ್ಲೋಸೈಟಿಸ್), ಉಸಿರಾಟದ ತೊಂದರೆಯೊಂದಿಗೆ ಮೆಗಾಲೋಬ್ಲಾಸ್ಟಿಕ್ ರಕ್ತಹೀನತೆ ಮತ್ತು ಬೆನ್ನುಹುರಿಯ ನರಮಾರ್ಗಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಮತೋಲನದ ತೊಂದರೆಗಳೂ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು.<sup class="ref"><a href="#vb-cite-5" id="vb-r-tv9-2026-08-24-1">[5]</a></sup></p>
+<p>ಕೊರತೆಯು ಸೌಮ್ಯ ಖಿನ್ನತೆ ಅಥವಾ ಆತಂಕದಿಂದ ಹಿಡಿದು ಗೊಂದಲ ಮತ್ತು <a class="wl" href="https://kn.wikipedia.org/wiki/ಬುದ್ಧಿಮಾಂದ್ಯ" target="_blank" rel="noopener">ಬುದ್ಧಿಮಾಂದ್ಯ</a>ದವರೆಗಿನ ಮಾನಸಿಕ ತೊಂದರೆಗಳಿಗೆ ಕಾರಣವಾಗಬಹುದು. ಕೆಲವು ನರಸಂಬಂಧಿ ಲಕ್ಷಣಗಳು <a class="wl" href="https://kn.wikipedia.org/wiki/ರಕ್ತಹೀನತೆ" target="_blank" rel="noopener">ರಕ್ತಹೀನತೆ</a> ಇಲ್ಲದಿದ್ದರೂ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು. ಕೆಲವು ನರಹಾನಿಗಳು ಶಾಶ್ವತವಾಗಬಹುದು; ಗರ್ಭಾವಸ್ಥೆಯ ತೊಂದರೆಗಳು ಮತ್ತು ಜನ್ಮದೋಷಗಳೂ ಇದರ ಸಂಭಾವ್ಯ ಪರಿಣಾಮಗಳು.<sup class="ref"><a href="#vb-cite-3" id="vb-r-nhs-3">[3]</a></sup></p>
+<h2 id="vb-s4">ಪತ್ತೆ ಮತ್ತು ಚಿಕಿತ್ಸೆ</h2>
+<p>ರಕ್ತ ಪರೀಕ್ಷೆಯಿಂದ ಕೊರತೆಯನ್ನು ದೃಢಪಡಿಸಲಾಗುತ್ತದೆ.<sup class="ref"><a href="#vb-cite-2" id="vb-r-etv-2026-08-03-5">[2]</a></sup><sup class="ref"><a href="#vb-cite-5" id="vb-r-tv9-2026-08-24-2">[5]</a></sup> ಐಸಿಎಂಆರ್ ಸಮೀಕ್ಷೆಯು ರಕ್ತದ ಸೀರಮ್‌ನಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣ ಪ್ರತಿ ಮಿಲಿಲೀಟರ್‌ಗೆ 203 ಪಿಕೋಗ್ರಾಂಗಿಂತ ಕಡಿಮೆ ಇರುವುದನ್ನು ಕೊರತೆ ಎಂದು ಪರಿಗಣಿಸಿತು.<sup class="ref"><a href="#vb-cite-6" id="vb-r-sampada-1">[6]</a></sup> ಚಿಕಿತ್ಸೆ ಕೊರತೆಯ ತೀವ್ರತೆ ಮತ್ತು ಕಾರಣವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ; ಸಾಮಾನ್ಯವಾಗಿ ಮೊದಲು ಚುಚ್ಚುಮದ್ದು, ನಂತರ ಮಾತ್ರೆ ಅಥವಾ ಚುಚ್ಚುಮದ್ದು ನೀಡಲಾಗುತ್ತದೆ. ಕೆಲವರಿಗೆ ಜೀವನಪರ್ಯಂತ ಚಿಕಿತ್ಸೆ ಬೇಕಾಗಬಹುದು.<sup class="ref"><a href="#vb-cite-3" id="vb-r-nhs-4">[3]</a></sup></p>
+<h2 id="vb-s5">ವ್ಯಾಪ್ತಿ</h2>
+<p>ಐಸಿಎಂಆರ್ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಪೋಷಣಾ ಸಂಸ್ಥೆ (ಎನ್‌ಐಎನ್) 2023–25ರಲ್ಲಿ ನಡೆಸಿದ 'ಸಂಪದ' (SAMPADA) ಸಮೀಕ್ಷೆಯ ಫಲಿತಾಂಶಗಳನ್ನು 2026ರ ನವೆಂಬರ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಯಿತು. 35 ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ 183 ಜಿಲ್ಲೆಗಳ 81,000ಕ್ಕೂ ಹೆಚ್ಚು ಮನೆಗಳ 2 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಜನರು ಇದರಲ್ಲಿ ಭಾಗವಹಿಸಿದ್ದರು; ಸುಮಾರು 1.7 ಲಕ್ಷ ರಕ್ತದ ಮಾದರಿಗಳನ್ನು ಸಂಗ್ರಹಿಸಲಾಯಿತು ಮತ್ತು ಅವುಗಳ ಒಂದು ಭಾಗದಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣವನ್ನು ಅಳೆಯಲಾಯಿತು.<sup class="ref"><a href="#vb-cite-7" id="vb-r-pib-2026-11-23-1">[7]</a></sup><sup class="ref"><a href="#vb-cite-8" id="vb-r-pv-2026-11-27-1">[8]</a></sup></p>
+<p>ಸಮೀಕ್ಷೆಯಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣ ನಿಗದಿತ ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಇದ್ದವರ ಪ್ರಮಾಣ:<sup class="ref"><a href="#vb-cite-6" id="vb-r-sampada-2">[6]</a></sup></p>
+<table class="wikitable"><tr><th>ಗುಂಪು</th><th>ಶೇಕಡಾ</th></tr><tr><td>12–59 ತಿಂಗಳ ಮಕ್ಕಳು</td><td>37.3</td></tr><tr><td>5–9 ವರ್ಷದ ಮಕ್ಕಳು</td><td>46.5</td></tr><tr><td>10–19 ವರ್ಷದ ಬಾಲಕರು</td><td>66.1</td></tr><tr><td>10–19 ವರ್ಷದ ಬಾಲಕಿಯರು</td><td>65.4</td></tr><tr><td>20–59 ವರ್ಷದ ಪುರುಷರು</td><td>60.4</td></tr><tr><td>20–59 ವರ್ಷದ ಮಹಿಳೆಯರು (ಗರ್ಭಿಣಿಯರು ಮತ್ತು ಹಾಲುಣಿಸುವವರನ್ನು ಹೊರತುಪಡಿಸಿ)</td><td>55.2</td></tr><tr><td>ಗರ್ಭಿಣಿಯರು</td><td>63.1</td></tr><tr><td>ಹಾಲುಣಿಸುವ ತಾಯಂದಿರು</td><td>51.8</td></tr><tr><td>60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಪುರುಷರು</td><td>46.8</td></tr><tr><td>60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಮಹಿಳೆಯರು</td><td>41.2</td></tr></table>
+<p>ನಗರ ಪ್ರದೇಶದ ಬಾಲಕರಲ್ಲಿ (ಶೇ. 68.6) ಗ್ರಾಮೀಣ ಬಾಲಕರಿಗಿಂತ (ಶೇ. 65.3) ಕೊರತೆ ಹೆಚ್ಚಿತ್ತು; ಬಾಲಕಿಯರಲ್ಲಿ ಇದು ವಿರುದ್ಧವಾಗಿತ್ತು (ಗ್ರಾಮೀಣ ಶೇ. 66.5, ನಗರ ಶೇ. 61.7).<sup class="ref"><a href="#vb-cite-4" id="vb-r-eedina-2026-11-27-4">[4]</a></sup> ರಕ್ತಹೀನತೆ ಇರುವವರಲ್ಲೂ ಇಲ್ಲದವರಲ್ಲೂ ವಿಟಮಿನ್ ಬಿ12 ಮತ್ತು ಫೋಲೇಟ್ ಕೊರತೆ ಬಹುತೇಕ ಸಮಾನ ಪ್ರಮಾಣದಲ್ಲಿತ್ತು. ಹೀಗಾಗಿ ದೇಶದ ರಕ್ತಹೀನತೆಗೆ ಈ ಕೊರತೆಗಳ ಕೊಡುಗೆ ಸೀಮಿತ ಎಂದು ಸಮೀಕ್ಷೆ ತೀರ್ಮಾನಿಸಿತು; ಮಹಿಳೆಯರು, ಬಾಲಕಿಯರು ಮತ್ತು ಮಕ್ಕಳಲ್ಲಿನ ರಕ್ತಹೀನತೆಯಲ್ಲಿ ಸುಮಾರು ಅರ್ಧದಷ್ಟಕ್ಕೆ ಕಬ್ಬಿಣದ ಕೊರತೆ ಕಾರಣ.<sup class="ref"><a href="#vb-cite-7" id="vb-r-pib-2026-11-23-2">[7]</a></sup><sup class="ref"><a href="#vb-cite-6" id="vb-r-sampada-3">[6]</a></sup></p>
+<h2 id="vb-s6">ಇವನ್ನೂ ಗಮನಿಸಿ</h2>
+<ul><li><a class="wl" href="https://kn.wikipedia.org/wiki/ಜೀವಸತ್ವಗಳು" target="_blank" rel="noopener">ಜೀವಸತ್ವಗಳು</a></li><li><a class="wl" href="https://kn.wikipedia.org/wiki/ರಕ್ತಹೀನತೆ" target="_blank" rel="noopener">ರಕ್ತಹೀನತೆ</a></li><li><a class="wl" href="https://kn.wikipedia.org/wiki/ಪೋಷಣಶಾಸ್ತ್ರ" target="_blank" rel="noopener">ಪೋಷಣಶಾಸ್ತ್ರ</a></li></ul>
+<h2 id="vb-refs">ಉಲ್ಲೇಖಗಳು</h2>
+<ol class="refs"><li id="vb-cite-1"><span class="back"><a href="#vb-r-tn-2026-10-29-1">a</a> <a href="#vb-r-tn-2026-10-29-2">b</a></span> Vinutha. <a href="https://kannada.timesnownews.com/lifestyle/how-to-know-vitamin-b12-deficiency-symptoms-causes-and-treatment-article-156425771" target="_blank" rel="noopener">“Vitamin B12 deficiency: ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆಯಾದಾಗ ದೇಹದಲ್ಲಿ ಗಮನಿಸಬೇಕಾದ ಆರಂಭಿಕ ಲಕ್ಷಣಗಳು”</a>. <i>ಟೈಮ್ಸ್ ನೌ ಕನ್ನಡ</i>. 2026-10-29. ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li><li id="vb-cite-2"><span class="back"><a href="#vb-r-etv-2026-08-03-1">a</a> <a href="#vb-r-etv-2026-08-03-2">b</a> <a href="#vb-r-etv-2026-08-03-3">c</a> <a href="#vb-r-etv-2026-08-03-4">d</a> <a href="#vb-r-etv-2026-08-03-5">e</a></span> <a href="https://www.etvbharat.com/kn/health/fatigue-forgetfulness-nervous-weakness-are-signs-of-vitamin-b12-deficiency-doctors-warning-if-ignored-kas26080303737" target="_blank" rel="noopener">“ಆಯಾಸ, ಮರೆವು, ನರಗಳ ದೌರ್ಬಲ್ಯ ವಿಟಮಿನ್ ಬಿ-12 ಕೊರತೆ ಚಿಹ್ನೆಗಳೇ? ನಿರ್ಲಕ್ಷಿಸಿದಂತೆ ವೈದ್ಯರ ಎಚ್ಚರಿಕೆ”</a>. <i>ಈಟಿವಿ ಭಾರತ್ ಕನ್ನಡ</i>. 2026-08-03. ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li><li id="vb-cite-3"><span class="back"><a href="#vb-r-nhs-1">a</a> <a href="#vb-r-nhs-2">b</a> <a href="#vb-r-nhs-3">c</a> <a href="#vb-r-nhs-4">d</a></span> <a href="https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/" target="_blank" rel="noopener">“Vitamin B12 or folate deficiency anaemia”</a>. National Health Service (UK). 2023-02-20. (ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ) ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li><li id="vb-cite-4"><span class="back"><a href="#vb-r-eedina-2026-11-27-1">a</a> <a href="#vb-r-eedina-2026-11-27-2">b</a> <a href="#vb-r-eedina-2026-11-27-3">c</a> <a href="#vb-r-eedina-2026-11-27-4">d</a></span> ಕೆ ಚೇತನ್ ಕುಮಾರ್. <a href="https://eedina.com/nation/two-thirds-of-indian-adolescents-deficient-in-vitamin-b12-icmr-survey/2026-11-27/" target="_blank" rel="noopener">“ದೇಶದ ಮೂರನೇ ಎರಡರಷ್ಟು ಹದಿಹರೆಯದವರಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆ: ಐಸಿಎಂಆರ್ ಸಮೀಕ್ಷೆ”</a>. <i>ಈ ದಿನ.ಕಾಮ್</i>. 2026-11-27. ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li><li id="vb-cite-5"><span class="back"><a href="#vb-r-tv9-2026-08-24-1">a</a> <a href="#vb-r-tv9-2026-08-24-2">b</a></span> Preethi Bhat Gunavante. <a href="https://tv9kannada.com/health/vitamin-b12-deficiency-doctor-reveals-5-warning-signs-you-should-not-ignore-1229085.html" target="_blank" rel="noopener">“ವಿಟಮಿನ್ ಬಿ12 ಕಡಿಮೆಯಾದರೆ ದೇಹದಲ್ಲಿ ಏನಾಗುತ್ತದೆ? ವೈದ್ಯರು ಹೇಳಿದ ಈ 5 ಲಕ್ಷಣಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ”</a>. <i>ಟಿವಿ9 ಕನ್ನಡ</i>. 2026-08-24. ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li><li id="vb-cite-6"><span class="back"><a href="#vb-r-sampada-1">a</a> <a href="#vb-r-sampada-2">b</a> <a href="#vb-r-sampada-3">c</a></span> <a href="https://www.nin.res.in/ebooks/Sampada_Anaemia_BM_Factsheet.pdf" target="_blank" rel="noopener">“SAMPADA 2023–2025: Anaemia and Micronutrient Deficiencies Across the Life Course in India (fact sheet)”</a>. ಐಸಿಎಂಆರ್–ರಾಷ್ಟ್ರೀಯ ಪೋಷಣಾ ಸಂಸ್ಥೆ, ಹೈದರಾಬಾದ್. 2026-11. (ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ) ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li><li id="vb-cite-7"><span class="back"><a href="#vb-r-pib-2026-11-23-1">a</a> <a href="#vb-r-pib-2026-11-23-2">b</a></span> <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340476" target="_blank" rel="noopener">“ICMR's SAMPADA survey shows lower prevalence of anaemia compared to previous national surveys”</a>. ಪತ್ರಿಕಾ ಮಾಹಿತಿ ಕಚೇರಿ (ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ). 2026-11-23. (ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ) ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li><li id="vb-cite-8"><span class="back"><a href="#vb-r-pv-2026-11-27-1">↑</a></span> ಪಿಟಿಐ. <a href="https://www.prajavani.net/news/india-news/vitamin-b-twelve-deficiency-in-indian-adolescents-icmr-survey-4424325" target="_blank" rel="noopener">“ದೇಶದ ಹದಿಹರೆಯದವರಲ್ಲಿ ಬಿ12 ವಿಟಮಿನ್‌ ಕೊರತೆ: ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಬಹಿರಂಗ”</a>. <i>ಪ್ರಜಾವಾಣಿ</i>. 2026-11-27. ಸಂಪರ್ಕಿಸಿದ ದಿನಾಂಕ 2026-12-07.</li></ol><div class="catlinks">ವರ್ಗಗಳು: <ul><li><a href="https://kn.wikipedia.org/wiki/ವರ್ಗ:%E0%B2%9C%E0%B3%80%E0%B2%B5%E0%B2%B8%E0%B2%A4%E0%B3%8D%E0%B2%B5%E0%B2%97%E0%B2%B3%E0%B3%81" target="_blank" rel="noopener">ಜೀವಸತ್ವಗಳು</a></li><li><a href="https://kn.wikipedia.org/wiki/ವರ್ಗ:%E0%B2%B0%E0%B3%8B%E0%B2%97%E0%B2%97%E0%B2%B3%E0%B3%81" target="_blank" rel="noopener">ರೋಗಗಳು</a></li></ul></div></article></div></section>
+<section class="view" id="v-wikitext"><p><button id="copy" type="button">Copy wikitext</button> <span id="cmsg" aria-live="polite"></span></p><pre id="wt">&#x27;&#x27;&#x27;ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆ&#x27;&#x27;&#x27; ಎಂದರೆ ದೇಹದಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 (ಕೋಬಾಲಮಿನ್) ಪ್ರಮಾಣ ಅಗತ್ಯಕ್ಕಿಂತ ಕಡಿಮೆಯಾಗುವ ಸ್ಥಿತಿ. ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಉತ್ಪತ್ತಿ ಮತ್ತು ನರಮಂಡಲದ ಆರೋಗ್ಯಕ್ಕೆ ಈ ಜೀವಸತ್ವ ಅಗತ್ಯ. ಇದರ ಕೊರತೆಯಿಂದ ದೇಹವು ಅಸಹಜವಾಗಿ ದೊಡ್ಡದಾದ, ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದ ಕೆಂಪು ರಕ್ತ ಕಣಗಳನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ (ಮೆಗಾಲೋಬ್ಲಾಸ್ಟಿಕ್ ರಕ್ತಹೀನತೆ); ನರಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ತೊಂದರೆಗಳೂ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು.
+
+ಆಹಾರದಲ್ಲಿ ಪ್ರಾಣಿಜನ್ಯ ಪದಾರ್ಥಗಳ ಕೊರತೆ, ಹೊಟ್ಟೆ ಮತ್ತು ಕರುಳಿನಲ್ಲಿ ಜೀವಸತ್ವದ ಹೀರಿಕೆಯ ತೊಂದರೆ ಮತ್ತು ಕೆಲವು ಔಷಧಗಳು ಇದಕ್ಕೆ ಕಾರಣಗಳು. ಆಯಾಸ, ಕೈಕಾಲುಗಳ ಜೋಮು, ಸಮತೋಲನದ ತೊಂದರೆ ಮತ್ತು ಮರೆವು ಇದರ ಲಕ್ಷಣಗಳು. ರಕ್ತ ಪರೀಕ್ಷೆಯಿಂದ ಇದನ್ನು ಪತ್ತೆಹಚ್ಚಲಾಗುತ್ತದೆ. 2026ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಭಾರತೀಯ ವೈದ್ಯಕೀಯ ಸಂಶೋಧನಾ ಮಂಡಳಿಯ (ಐಸಿಎಂಆರ್) ರಾಷ್ಟ್ರೀಯ ಸಮೀಕ್ಷೆಯ ಪ್ರಕಾರ, ಭಾರತದಲ್ಲಿ ಸುಮಾರು ಮೂರನೇ ಎರಡರಷ್ಟು ಹದಿಹರೆಯದವರಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣ ನಿಗದಿತ ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಇತ್ತು. ಆದರೆ ರಕ್ತಹೀನತೆ ಇರುವವರಲ್ಲೂ ಇಲ್ಲದವರಲ್ಲೂ ಈ ಕೊರತೆ ಬಹುತೇಕ ಸಮಾನ ಪ್ರಮಾಣದಲ್ಲಿದ್ದುದರಿಂದ, ದೇಶದ ರಕ್ತಹೀನತೆಗೆ ಇದರ ಕೊಡುಗೆ ಸೀಮಿತ ಎಂದು ಸಮೀಕ್ಷೆ ಹೇಳಿದೆ.
+
+== ವಿಟಮಿನ್ ಬಿ12ರ ಪಾತ್ರ ==
+ವಿಟಮಿನ್ ಬಿ12 ನೀರಿನಲ್ಲಿ ಕರಗುವ [[ಜೀವಸತ್ವಗಳು|ಜೀವಸತ್ವ]]. ನರ ಕೋಶಗಳು, [[ಕೆಂಪು ರಕ್ತ ಕಣ]]ಗಳು ಮತ್ತು ಡಿಎನ್‌ಎ ರಚನೆಗೆ ಇದು ಅಗತ್ಯ.&lt;ref name=&quot;tn-2026-10-29&quot;/&gt;&lt;ref name=&quot;etv-2026-08-03&quot;/&gt; ದೇಹ ಸ್ವತಃ ಈ ಜೀವಸತ್ವವನ್ನು ತಯಾರಿಸುವುದಿಲ್ಲ; ಮಾಂಸ, ಮೀನು, ಮೊಟ್ಟೆ, [[ಹಾಲು]] ಮತ್ತು ಹಾಲಿನ ಉತ್ಪನ್ನಗಳು ಹಾಗೂ ಜೀವಸತ್ವ ಸೇರಿಸಿದ (ಫೋರ್ಟಿಫೈಡ್) ಆಹಾರಗಳು ಇದರ ಮೂಲಗಳು.&lt;ref name=&quot;nhs&quot;/&gt;&lt;ref name=&quot;eedina-2026-11-27&quot;/&gt; ಸಸ್ಯಜನ್ಯ ಆಹಾರಗಳಲ್ಲಿ ಇದು ಬಹುತೇಕ ಇರುವುದಿಲ್ಲ.&lt;ref name=&quot;etv-2026-08-03&quot;/&gt;
+
+== ಕಾರಣಗಳು ==
+ಆಹಾರದಲ್ಲಿ ಪ್ರಾಣಿಜನ್ಯ ಪದಾರ್ಥಗಳು ಕಡಿಮೆ ಇರುವುದು ಅಥವಾ ದೇಹ ಜೀವಸತ್ವವನ್ನು ಸರಿಯಾಗಿ ಹೀರಿಕೊಳ್ಳದಿರುವುದು ಕೊರತೆಗೆ ಮುಖ್ಯ ಕಾರಣಗಳು.&lt;ref name=&quot;eedina-2026-11-27&quot;/&gt; ಜಠರದ ಉರಿಯೂತ ಅಥವಾ ಜಠರದಲ್ಲಿ ಆಮ್ಲದ ಕೊರತೆ, ಪರ್ನಿಷಿಯಸ್ ರಕ್ತಹೀನತೆ, [[ಕ್ರೋನ್ಸ್ ಕಾಯಿಲೆ]], ಸೀಲಿಯಾಕ್ ಕಾಯಿಲೆ ಮತ್ತು ಜಠರದ ಬೈಪಾಸ್ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಹೀರಿಕೆಯ ತೊಂದರೆಗೆ ಕಾರಣವಾಗಬಹುದು.&lt;ref name=&quot;tn-2026-10-29&quot;/&gt; ಪರ್ನಿಷಿಯಸ್ ರಕ್ತಹೀನತೆ ಎಂಬುದು ಹೀರಿಕೆಯನ್ನು ತಡೆಯುವ ಸ್ವರಕ್ಷಿತ (ಆಟೋಇಮ್ಯೂನ್) ಕಾಯಿಲೆ; ಬ್ರಿಟನ್‌ನಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆಗೆ ಇದೇ ಅತಿ ಸಾಮಾನ್ಯ ಕಾರಣ ಎಂದು ಅಲ್ಲಿನ ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ಸೇವೆ (ಎನ್‌ಎಚ್‌ಎಸ್) ಹೇಳುತ್ತದೆ. ಸೆಳವು ನಿರೋಧಕ ಔಷಧಗಳು ಮತ್ತು ಜಠರದ ಆಮ್ಲ ಕಡಿಮೆ ಮಾಡುವ ಕೆಲವು ಔಷಧಗಳೂ ಕೊರತೆಗೆ ಕಾರಣವಾಗಬಹುದು.&lt;ref name=&quot;nhs&quot;/&gt;
+
+ವೃದ್ಧರು, [[ಸಸ್ಯಾಹಾರ|ಸಸ್ಯಾಹಾರಿಗಳು]], ಜೀರ್ಣಾಂಗದ ತೊಂದರೆ ಇರುವವರು, ದೀರ್ಘಕಾಲ ಆಮ್ಲ ನಿಯಂತ್ರಕ ಔಷಧ ಸೇವಿಸುವವರು ಮತ್ತು [[ಮಧುಮೇಹ]]ಕ್ಕೆ ಬಳಸುವ ಮೆಟ್‌ಫಾರ್ಮಿನ್ ಸೇವಿಸುವವರಲ್ಲಿ ಕೊರತೆಯ ಅಪಾಯ ಹೆಚ್ಚು ಎಂದು ಆರೋಗ್ಯ ತಜ್ಞರು ಹೇಳುತ್ತಾರೆ.&lt;ref name=&quot;etv-2026-08-03&quot;/&gt;
+
+== ಲಕ್ಷಣಗಳು ಮತ್ತು ಪರಿಣಾಮಗಳು ==
+ಆಯಾಸ, ತಲೆಸುತ್ತು, ಕೈಕಾಲುಗಳಲ್ಲಿ ಜೋಮು ಮತ್ತು ಜುಮ್ಮೆನಿಸುವಿಕೆ, ಸಮತೋಲನ ತಪ್ಪುವುದು, ಮರೆವು ಮತ್ತು ಏಕಾಗ್ರತೆಯ ಕೊರತೆ ಸಾಮಾನ್ಯವಾಗಿ ಕಾಣುವ ಲಕ್ಷಣಗಳು.&lt;ref name=&quot;etv-2026-08-03&quot;/&gt;&lt;ref name=&quot;eedina-2026-11-27&quot;/&gt; ನಾಲಿಗೆ ನಯವಾಗಿ, ಕೆಂಪಾಗಿ ಅಥವಾ ನೋವಿನಿಂದ ಕೂಡಿರುವುದು (ಅಟ್ರೋಫಿಕ್ ಗ್ಲೋಸೈಟಿಸ್), ಉಸಿರಾಟದ ತೊಂದರೆಯೊಂದಿಗೆ ಮೆಗಾಲೋಬ್ಲಾಸ್ಟಿಕ್ ರಕ್ತಹೀನತೆ ಮತ್ತು ಬೆನ್ನುಹುರಿಯ ನರಮಾರ್ಗಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಮತೋಲನದ ತೊಂದರೆಗಳೂ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು.&lt;ref name=&quot;tv9-2026-08-24&quot;/&gt;
+
+ಕೊರತೆಯು ಸೌಮ್ಯ ಖಿನ್ನತೆ ಅಥವಾ ಆತಂಕದಿಂದ ಹಿಡಿದು ಗೊಂದಲ ಮತ್ತು [[ಬುದ್ಧಿಮಾಂದ್ಯ]]ದವರೆಗಿನ ಮಾನಸಿಕ ತೊಂದರೆಗಳಿಗೆ ಕಾರಣವಾಗಬಹುದು. ಕೆಲವು ನರಸಂಬಂಧಿ ಲಕ್ಷಣಗಳು [[ರಕ್ತಹೀನತೆ]] ಇಲ್ಲದಿದ್ದರೂ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು. ಕೆಲವು ನರಹಾನಿಗಳು ಶಾಶ್ವತವಾಗಬಹುದು; ಗರ್ಭಾವಸ್ಥೆಯ ತೊಂದರೆಗಳು ಮತ್ತು ಜನ್ಮದೋಷಗಳೂ ಇದರ ಸಂಭಾವ್ಯ ಪರಿಣಾಮಗಳು.&lt;ref name=&quot;nhs&quot;/&gt;
+
+== ಪತ್ತೆ ಮತ್ತು ಚಿಕಿತ್ಸೆ ==
+ರಕ್ತ ಪರೀಕ್ಷೆಯಿಂದ ಕೊರತೆಯನ್ನು ದೃಢಪಡಿಸಲಾಗುತ್ತದೆ.&lt;ref name=&quot;etv-2026-08-03&quot;/&gt;&lt;ref name=&quot;tv9-2026-08-24&quot;/&gt; ಐಸಿಎಂಆರ್ ಸಮೀಕ್ಷೆಯು ರಕ್ತದ ಸೀರಮ್‌ನಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣ ಪ್ರತಿ ಮಿಲಿಲೀಟರ್‌ಗೆ 203 ಪಿಕೋಗ್ರಾಂಗಿಂತ ಕಡಿಮೆ ಇರುವುದನ್ನು ಕೊರತೆ ಎಂದು ಪರಿಗಣಿಸಿತು.&lt;ref name=&quot;sampada&quot;/&gt; ಚಿಕಿತ್ಸೆ ಕೊರತೆಯ ತೀವ್ರತೆ ಮತ್ತು ಕಾರಣವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ; ಸಾಮಾನ್ಯವಾಗಿ ಮೊದಲು ಚುಚ್ಚುಮದ್ದು, ನಂತರ ಮಾತ್ರೆ ಅಥವಾ ಚುಚ್ಚುಮದ್ದು ನೀಡಲಾಗುತ್ತದೆ. ಕೆಲವರಿಗೆ ಜೀವನಪರ್ಯಂತ ಚಿಕಿತ್ಸೆ ಬೇಕಾಗಬಹುದು.&lt;ref name=&quot;nhs&quot;/&gt;
+
+== ವ್ಯಾಪ್ತಿ ==
+ಐಸಿಎಂಆರ್ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಪೋಷಣಾ ಸಂಸ್ಥೆ (ಎನ್‌ಐಎನ್) 2023–25ರಲ್ಲಿ ನಡೆಸಿದ &#x27;ಸಂಪದ&#x27; (SAMPADA) ಸಮೀಕ್ಷೆಯ ಫಲಿತಾಂಶಗಳನ್ನು 2026ರ ನವೆಂಬರ್‌ನಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಯಿತು. 35 ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ 183 ಜಿಲ್ಲೆಗಳ 81,000ಕ್ಕೂ ಹೆಚ್ಚು ಮನೆಗಳ 2 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಜನರು ಇದರಲ್ಲಿ ಭಾಗವಹಿಸಿದ್ದರು; ಸುಮಾರು 1.7 ಲಕ್ಷ ರಕ್ತದ ಮಾದರಿಗಳನ್ನು ಸಂಗ್ರಹಿಸಲಾಯಿತು ಮತ್ತು ಅವುಗಳ ಒಂದು ಭಾಗದಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣವನ್ನು ಅಳೆಯಲಾಯಿತು.&lt;ref name=&quot;pib-2026-11-23&quot;/&gt;&lt;ref name=&quot;pv-2026-11-27&quot;/&gt;
+
+ಸಮೀಕ್ಷೆಯಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಪ್ರಮಾಣ ನಿಗದಿತ ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಇದ್ದವರ ಪ್ರಮಾಣ:&lt;ref name=&quot;sampada&quot;/&gt;
+{| class=&quot;wikitable&quot;
+! ಗುಂಪು !! ಶೇಕಡಾ
+|-
+| 12–59 ತಿಂಗಳ ಮಕ್ಕಳು || 37.3
+|-
+| 5–9 ವರ್ಷದ ಮಕ್ಕಳು || 46.5
+|-
+| 10–19 ವರ್ಷದ ಬಾಲಕರು || 66.1
+|-
+| 10–19 ವರ್ಷದ ಬಾಲಕಿಯರು || 65.4
+|-
+| 20–59 ವರ್ಷದ ಪುರುಷರು || 60.4
+|-
+| 20–59 ವರ್ಷದ ಮಹಿಳೆಯರು (ಗರ್ಭಿಣಿಯರು ಮತ್ತು ಹಾಲುಣಿಸುವವರನ್ನು ಹೊರತುಪಡಿಸಿ) || 55.2
+|-
+| ಗರ್ಭಿಣಿಯರು || 63.1
+|-
+| ಹಾಲುಣಿಸುವ ತಾಯಂದಿರು || 51.8
+|-
+| 60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಪುರುಷರು || 46.8
+|-
+| 60 ವರ್ಷ ಮೇಲ್ಪಟ್ಟ ಮಹಿಳೆಯರು || 41.2
+|}
+
+ನಗರ ಪ್ರದೇಶದ ಬಾಲಕರಲ್ಲಿ (ಶೇ. 68.6) ಗ್ರಾಮೀಣ ಬಾಲಕರಿಗಿಂತ (ಶೇ. 65.3) ಕೊರತೆ ಹೆಚ್ಚಿತ್ತು; ಬಾಲಕಿಯರಲ್ಲಿ ಇದು ವಿರುದ್ಧವಾಗಿತ್ತು (ಗ್ರಾಮೀಣ ಶೇ. 66.5, ನಗರ ಶೇ. 61.7).&lt;ref name=&quot;eedina-2026-11-27&quot;/&gt; ರಕ್ತಹೀನತೆ ಇರುವವರಲ್ಲೂ ಇಲ್ಲದವರಲ್ಲೂ ವಿಟಮಿನ್ ಬಿ12 ಮತ್ತು ಫೋಲೇಟ್ ಕೊರತೆ ಬಹುತೇಕ ಸಮಾನ ಪ್ರಮಾಣದಲ್ಲಿತ್ತು. ಹೀಗಾಗಿ ದೇಶದ ರಕ್ತಹೀನತೆಗೆ ಈ ಕೊರತೆಗಳ ಕೊಡುಗೆ ಸೀಮಿತ ಎಂದು ಸಮೀಕ್ಷೆ ತೀರ್ಮಾನಿಸಿತು; ಮಹಿಳೆಯರು, ಬಾಲಕಿಯರು ಮತ್ತು ಮಕ್ಕಳಲ್ಲಿನ ರಕ್ತಹೀನತೆಯಲ್ಲಿ ಸುಮಾರು ಅರ್ಧದಷ್ಟಕ್ಕೆ ಕಬ್ಬಿಣದ ಕೊರತೆ ಕಾರಣ.&lt;ref name=&quot;pib-2026-11-23&quot;/&gt;&lt;ref name=&quot;sampada&quot;/&gt;
+
+== ಇವನ್ನೂ ಗಮನಿಸಿ ==
+* [[ಜೀವಸತ್ವಗಳು]]
+* [[ರಕ್ತಹೀನತೆ]]
+* [[ಪೋಷಣಶಾಸ್ತ್ರ]]
+
+== ಉಲ್ಲೇಖಗಳು ==
+{{Reflist|refs=
+&lt;ref name=&quot;sampada&quot;&gt;{{Cite web |title=SAMPADA 2023–2025: Anaemia and Micronutrient Deficiencies Across the Life Course in India (fact sheet) |url=https://www.nin.res.in/ebooks/Sampada_Anaemia_BM_Factsheet.pdf |publisher=ಐಸಿಎಂಆರ್–ರಾಷ್ಟ್ರೀಯ ಪೋಷಣಾ ಸಂಸ್ಥೆ, ಹೈದರಾಬಾದ್ |date=2026-11 |language=en |access-date=2026-12-07}}&lt;/ref&gt;
+&lt;ref name=&quot;pib-2026-11-23&quot;&gt;{{Cite web |title=ICMR&#x27;s SAMPADA survey shows lower prevalence of anaemia compared to previous national surveys |url=https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340476 |publisher=ಪತ್ರಿಕಾ ಮಾಹಿತಿ ಕಚೇರಿ (ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ) |date=2026-11-23 |language=en |access-date=2026-12-07}}&lt;/ref&gt;
+&lt;ref name=&quot;nhs&quot;&gt;{{Cite web |title=Vitamin B12 or folate deficiency anaemia |url=https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/ |publisher=National Health Service (UK) |date=2023-02-20 |language=en |access-date=2026-12-07}}&lt;/ref&gt;
+&lt;ref name=&quot;etv-2026-08-03&quot;&gt;{{Cite news |title=ಆಯಾಸ, ಮರೆವು, ನರಗಳ ದೌರ್ಬಲ್ಯ ವಿಟಮಿನ್ ಬಿ-12 ಕೊರತೆ ಚಿಹ್ನೆಗಳೇ? ನಿರ್ಲಕ್ಷಿಸಿದಂತೆ ವೈದ್ಯರ ಎಚ್ಚರಿಕೆ |url=https://www.etvbharat.com/kn/health/fatigue-forgetfulness-nervous-weakness-are-signs-of-vitamin-b12-deficiency-doctors-warning-if-ignored-kas26080303737 |work=ಈಟಿವಿ ಭಾರತ್ ಕನ್ನಡ |date=2026-08-03 |language=kn |access-date=2026-12-07}}&lt;/ref&gt;
+&lt;ref name=&quot;tv9-2026-08-24&quot;&gt;{{Cite news |author=Preethi Bhat Gunavante |title=ವಿಟಮಿನ್ ಬಿ12 ಕಡಿಮೆಯಾದರೆ ದೇಹದಲ್ಲಿ ಏನಾಗುತ್ತದೆ? ವೈದ್ಯರು ಹೇಳಿದ ಈ 5 ಲಕ್ಷಣಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ |url=https://tv9kannada.com/health/vitamin-b12-deficiency-doctor-reveals-5-warning-signs-you-should-not-ignore-1229085.html |work=ಟಿವಿ9 ಕನ್ನಡ |date=2026-08-24 |language=kn |access-date=2026-12-07}}&lt;/ref&gt;
+&lt;ref name=&quot;tn-2026-10-29&quot;&gt;{{Cite news |author=Vinutha |title=Vitamin B12 deficiency: ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆಯಾದಾಗ ದೇಹದಲ್ಲಿ ಗಮನಿಸಬೇಕಾದ ಆರಂಭಿಕ ಲಕ್ಷಣಗಳು |url=https://kannada.timesnownews.com/lifestyle/how-to-know-vitamin-b12-deficiency-symptoms-causes-and-treatment-article-156425771 |work=ಟೈಮ್ಸ್ ನೌ ಕನ್ನಡ |date=2026-10-29 |language=kn |access-date=2026-12-07}}&lt;/ref&gt;
+&lt;ref name=&quot;eedina-2026-11-27&quot;&gt;{{Cite news |author=ಕೆ ಚೇತನ್ ಕುಮಾರ್ |title=ದೇಶದ ಮೂರನೇ ಎರಡರಷ್ಟು ಹದಿಹರೆಯದವರಲ್ಲಿ ವಿಟಮಿನ್ ಬಿ12 ಕೊರತೆ: ಐಸಿಎಂಆರ್ ಸಮೀಕ್ಷೆ |url=https://eedina.com/nation/two-thirds-of-indian-adolescents-deficient-in-vitamin-b12-icmr-survey/2026-11-27/ |work=ಈ ದಿನ.ಕಾಮ್ |date=2026-11-27 |language=kn |access-date=2026-12-07}}&lt;/ref&gt;
+&lt;ref name=&quot;pv-2026-11-27&quot;&gt;{{Cite news |author=ಪಿಟಿಐ |title=ದೇಶದ ಹದಿಹರೆಯದವರಲ್ಲಿ ಬಿ12 ವಿಟಮಿನ್‌ ಕೊರತೆ: ಸಮೀಕ್ಷೆಯಲ್ಲಿ ಬಹಿರಂಗ |url=https://www.prajavani.net/news/india-news/vitamin-b-twelve-deficiency-in-indian-adolescents-icmr-survey-4424325 |work=ಪ್ರಜಾವಾಣಿ |date=2026-11-27 |language=kn |access-date=2026-12-07}}&lt;/ref&gt;
+}}
+
+[[ವರ್ಗ:ಜೀವಸತ್ವಗಳು]]
+[[ವರ್ಗ:ರೋಗಗಳು]]
+</pre></section>
+<footer style="border-top:1px solid var(--rule);margin-top:40px;padding-top:12px;font:13px/1.6 Inter,sans-serif;color:var(--mute)">ಪಠ್ಯ <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> ಪರವಾನಗಿಯಡಿ ಲಭ್ಯ. Temporary draft site of Open Knowledge Initiatives, IIIT Hyderabad; not a Wikipedia or Wikimedia Foundation site. Links go to Kannada Wikipedia.</footer></main>
+<script>{
+const views=['article','wikitext'];
+function show(){let v=location.hash.slice(1);if(!views.includes(v))v='article';
+for(const x of views){document.getElementById('v-'+x).classList.toggle('on',x===v)}
+for(const a of document.querySelectorAll('nav.tabs a'))a.classList.toggle('on',a.dataset.v===v)}
+window.addEventListener('hashchange',show);show();
+for(const a of document.querySelectorAll('.toc a, sup.ref a, ol.refs .back a'))a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});
+document.getElementById('copy').addEventListener('click',async()=>{const m=document.getElementById('cmsg');try{await navigator.clipboard.writeText(document.getElementById('wt').textContent);m.textContent='Copied.'}catch(e){m.textContent='Copy was blocked; select the text instead.'}});
+}</script>
+</body></html>
