@@ -1,0 +1,16 @@
+/* Topic-tree list pages (built by mk_trees.py); base styles come from ../te/site.css */
+.no{color:var(--muted);font-weight:400;margin-right:.25em}
+.root{border:1px solid var(--line-soft);background:var(--box);padding:10px 14px;margin:14px 0}
+.root b{display:block;font-size:.8rem;color:var(--muted)}
+.root>a{font-weight:600;font-size:1.1rem}
+ul.tree{list-style:none;margin:.4em 0 1em;padding:0}
+ul.tree li{position:relative;margin:0;padding:5px 0}
+ul.tree li>a{font-weight:600}
+ul.tree ul.tree{margin:.3em 0 0 .5em}
+ul.tree ul.tree>li{padding-left:22px;border-left:1px solid var(--line)}
+ul.tree ul.tree>li::before{content:"";position:absolute;left:0;top:1.25em;width:15px;border-top:1px solid var(--line)}
+ul.tree ul.tree>li:last-child{border-left-color:transparent}
+ul.tree ul.tree>li:last-child::after{content:"";position:absolute;left:-1px;top:0;height:1.25em;border-left:1px solid var(--line)}
+.d,.inn{display:block;font-size:.9rem;line-height:1.5}
+.inn{color:var(--muted)}
+.others{border-top:1px solid var(--line-soft);margin-top:28px;padding-top:12px}
