@@ -94,3 +94,5 @@ details.mtoc ul{list-style:none;margin:6px 0 2px;padding:0} details.mtoc li{marg
 .hist{list-style:none;padding-left:0}.hist li{margin:0 0 1em}.hist .credit{color:#54595d;font-size:.92em}.hist details{margin-top:.4em}.hist pre.wikitext{max-height:24em;overflow:auto}
 .hgroup h3{font-size:1.05em;margin:1em 0 .3em;border-bottom:1px solid #eaecf0}.hnav{font-size:.92em;line-height:1.8}.htotal{font-weight:normal;font-size:.8em;color:#54595d;margin-left:.5em}
 .railtop{margin:0 0 14px;font-size:.85rem}
+
+.crumb{font-size:.88rem;color:var(--muted);margin:0 0 6px}

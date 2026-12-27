@@ -1,0 +1,22 @@
+/* Main page, area pages and A-Z page (built by mk_site.py); base styles come from te/site.css */
+.notwp{border:1px solid var(--line);border-left-width:4px;background:var(--box);padding:10px 14px;margin:12px 0;line-height:1.6}.one{margin:4px 0 8px;font-size:.9rem;line-height:1.5;color:var(--muted)}.whole{margin:8px 0 2px;font-size:.92rem;font-weight:600}.trees{columns:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;align-items:stretch}.trees .grp{margin:0}
+.wrap{border-top:1px solid var(--line-soft);padding-top:16px}
+.hdr{padding-block:10px}
+h2.sec{font-family:var(--f-head);font-weight:400;font-size:1.4rem;margin:1.2em 0 .5em;padding-bottom:3px;border-bottom:1px solid var(--line)}
+.bigsearch{background:var(--box);border:1px solid var(--line-soft);padding:16px;margin:4px 0 0}
+.bigsearch label{display:block;font-weight:600;margin-bottom:8px}
+.sr{display:flex;gap:8px}.sr button{font:inherit;font-weight:600;padding:8px 16px;border:1px solid var(--line);border-radius:2px;background:var(--bg);color:var(--fg);cursor:pointer}
+.bigsearch input{flex:1;min-width:0;font:inherit;font-size:1.05rem;padding:10px 12px;border:1px solid var(--line);border-radius:2px;background:var(--bg);color:var(--fg)}
+#hits{list-style:none;margin:0;padding:0}#hits li{padding:8px 0 0}
+.groups{columns:3 270px;column-gap:16px}
+.grp{break-inside:avoid;border:1px solid var(--line-soft);background:var(--box);padding:10px 14px;margin:0 0 16px}
+.grp summary{cursor:pointer}.grp h3{display:inline;font-family:var(--f-head);font-weight:600;font-size:1.12rem}
+.grp ul{list-style:none;margin:8px 0 0;padding:0}.grp li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px solid var(--line-soft)}
+.n{color:var(--muted);font-variant-numeric:tabular-nums}
+.all{font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.crumb{font-size:.88rem;color:var(--muted);margin:0 0 6px}
+.intro{max-width:70ch}.list{columns:3 260px;column-gap:28px;margin:12px 0;padding-left:1.2em}.list li{margin:0 0 .45em;break-inside:avoid}
+.rel{border:1px solid var(--line-soft);background:var(--box);padding:8px 12px}
+.letters{display:flex;flex-wrap:wrap;gap:4px}.letters a{display:inline-flex;align-items:center;justify-content:center;font:inherit;text-decoration:none;min-width:38px;min-height:38px;border:1px solid var(--line-soft);background:var(--box);color:var(--link);border-radius:2px}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr);gap:0}.grp li{padding:9px 0}.grp summary{padding:4px 0}}
