@@ -3460,7 +3460,7 @@
     if(q&&/Badminton at the Asian Games|ఏషియన్ గేమ్స్ బ్యాడ్మింటన్|ఏషియాడ్|ఆసియా క్రీడలు/i.test(q)){go('asian-games-badminton');return;}/*/art:asian-games-badminton:search*//*art:salt-tax:search*/
     if(q&&/Salt tax|Salt tax in India|Madras salt monopoly|మద్రాసు ఉప్పు గుత్తాధిపత్యం|ఉప్పు గుత్తాధిపత్యం/i.test(q)){go('salt-tax');return;}/*/art:salt-tax:search*//*art:rochdale-pioneers:search*/
     if(q&&/Rochdale Pioneers|Rochdale Society of Equitable Pioneers|రాక్‌డేల్ పయనీర్లు|రాక్డేల్|రాక్డేలు సంఘం|రోచ్‌డేల్ సూత్రాలు/i.test(q)){go('rochdale-pioneers');return;}/*/art:rochdale-pioneers:search*//*art:co-operative-credit-society:search*/
-    if(q&&/Co-operative credit society|Cooperative credit society|Primary Agricultural Credit Society|PACS|పీఏసీఎస్|ప్రాథమిక వ్యవసాయ పరపతి సంఘం|ప్రాథమిక వ్యవసాయ సహకార సంఘం/i.test(q)){go('co-operative-credit-society');return;}/*/art:co-operative-credit-society:search*//*search-rules-end*/
+    if(q&&/Co-operative credit society|Cooperative credit society|Rural credit society|Raiffeisen|పరపతి సంఘం|సహకార పరపతి సంఘాలు|రైఫైజెన్ సంఘాలు/i.test(q)){go('co-operative-credit-society');return;}/*/art:co-operative-credit-society:search*//*search-rules-end*/
     if(q){
       var ql=q.toLowerCase(), hit=[].filter.call(document.querySelectorAll('#home-list a[href^="te/"]'),function(a){return a.textContent.toLowerCase().indexOf(ql)>-1;});
       if(hit.length){ location.href=hit[0].getAttribute('href'); return; }
